@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30T23:24:49.531Z",
+ "fecha": "2026-12-02T07:53:03.069Z",
  "prueba": false,
  "cadenas": {
   "jumbo": {
@@ -11,11 +11,11 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Jumbo.cl | Supermercado de Chile",
-     "largo": 757561,
-     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmwvjvpkg\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/3h68ui0o0u1vh.js?d",
+     "largo": 757603,
+     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmx56exyu\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/3h68ui0o0u1vh.js?d",
      "pistas": [
-      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20JUMBO.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
@@ -53,16 +53,16 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Jumbo.cl | Supermercado de Chile",
-     "largo": 757653,
-     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmwvjvpkg\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/3h68ui0o0u1vh.js?d",
+     "largo": 757695,
+     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmx56exyu\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/3h68ui0o0u1vh.js?d",
      "pistas": [
+      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/busqueda?ft={search_term_string}\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20JUMBO.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
       "https://api.whatsapp.com/send/?phone=56941540961\\",
       "https://be-reg-groceries-bff-jumbo.*\\",
-      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/api/io/_v/api/intelligent-search/product_search\\",
       "/experiencias-jumbo/productos-importados\\",
       "/experiencias-jumbo/productos-importados/productos-alemanes\\",
@@ -94,20 +94,20 @@
      "status": 200,
      "productos": 160,
      "ejemplos": [
-      "Leche Soprole Entera Natural 1 L · $1075",
       "Leche Colun Entera 1 L · $1080",
-      "Leche Cuisine & Co Entera 1 L · $1200",
-      "Pack 12 un. Leche Soprole Entera Natural 1 L · $12900"
+      "Leche Cuisine & Co Entera 1 L · $1000",
+      "Leche Soprole Entera Natural 1 L · $1100",
+      "Leche Loncoleche Entera 1 L · $825"
      ],
      "ejemplo": {
-      "name": "Leche Soprole Entera Natural 1 L",
-      "brand": "Soprole",
-      "v": 1075,
+      "name": "Leche Colun Entera 1 L",
+      "brand": "Colun",
+      "v": 1080,
       "l": null,
       "card": {},
       "ean": null,
-      "img": "https://jumbocl.vteximg.com.br/arquivos/ids/692694-250-250/Leche-Soprole-Entera-Natural-1-L.jpg?v=639292275978300000",
-      "url": "https://www.jumbo.cl/leche-soprole-natural-1-litro/p",
+      "img": "https://jumbocl.vteximg.com.br/arquivos/ids/348513-250-250/Leche-entera-1-L.jpg?v=638776485157100000",
+      "url": "https://www.jumbo.cl/leche-entera-colun-caja-1-l-natural/p",
       "extra": "",
       "agotado": false
      }
@@ -124,13 +124,13 @@
      "id": "leche-soprole",
      "rinde": "Soprole · Leche Entera · 1 L",
      "tienda": "Leche Soprole Entera Natural 1 L",
-     "precio": 1075
+     "precio": 1100
     },
     {
      "id": "leche-lonco",
      "rinde": "Loncoleche · Leche Entera · 1 L",
      "tienda": "Leche Loncoleche Entera 1 L",
-     "precio": 1000
+     "precio": 825
     },
     {
      "id": "leche-sl",
@@ -142,7 +142,7 @@
      "id": "leche-desc",
      "rinde": "Loncoleche · Leche Descremada · 1 L",
      "tienda": "Leche Loncoleche Descremada 1 L",
-     "precio": 1000
+     "precio": 750
     },
     {
      "id": "queso-gauda",
@@ -178,7 +178,7 @@
      "id": "nectar",
      "rinde": "Watt's · Néctar Durazno · 1,5 L",
      "tienda": "Néctar Watt's Durazno 1.5 L",
-     "precio": 1333
+     "precio": 1497
     },
     {
      "id": "agua",
@@ -225,8 +225,8 @@
     {
      "id": "arroz2",
      "rinde": "Miraflores · Arroz Grado 1 · 1 kg",
-     "tienda": "Arroz Grado 2 Miraflores Grano Largo y Laminado 1 kg",
-     "precio": 1864
+     "tienda": "Arroz Grado 1 Miraflores Grano Largo y Ancho 1 kg",
+     "precio": 1980
     },
     {
      "id": "arroz-int",
@@ -238,7 +238,7 @@
      "id": "fideos",
      "rinde": "Carozzi · Spaghetti N°5 · 400 g",
      "tienda": "Pasta Spaghetti N°5 Carozzi 400 g",
-     "precio": 700
+     "precio": 833
     },
     {
      "id": "fideos2",
@@ -316,13 +316,13 @@
      "id": "palta",
      "rinde": "Granel · Palta Hass · 1 kg",
      "tienda": "Palta Hass Malla 1 kg",
-     "precio": 2490
+     "precio": 3550
     },
     {
      "id": "lechuga",
      "rinde": "Granel · Lechuga Escarola · 1 un",
-     "tienda": "Lechuga Escarola Feria 1 un.",
-     "precio": 1360
+     "tienda": "Lechuga Escarola 1 un.",
+     "precio": 1350
     },
     {
      "id": "cebolla",
@@ -334,7 +334,7 @@
      "id": "limon",
      "rinde": "Granel · Limón · 1 kg",
      "tienda": "Limón Malla 1 kg",
-     "precio": 895
+     "precio": 1590
     },
     {
      "id": "molida",
@@ -356,70 +356,70 @@
     }
    ],
    "sin": [
-    "leche-choc (76 resultados)",
+    "leche-choc (79 resultados)",
     "yog-fru (48 resultados)",
     "yog-gri (52 resultados)",
     "yog-pro (72 resultados)",
     "quesillo (48 resultados)",
-    "queso-crema (60 resultados)",
-    "huevos1 (48 resultados)",
-    "coca-zero (55 resultados)",
-    "fanta-zero (32 resultados)",
-    "nectar-light (67 resultados)",
-    "zuko (44 resultados)",
-    "agua2 (71 resultados)",
+    "queso-crema (56 resultados)",
+    "huevos1 (44 resultados)",
+    "coca-zero (44 resultados)",
+    "fanta-zero (40 resultados)",
+    "nectar-light (64 resultados)",
+    "zuko (40 resultados)",
+    "agua2 (60 resultados)",
     "te1 (96 resultados)",
-    "cafe2 (64 resultados)",
+    "cafe2 (63 resultados)",
     "chocapic (40 resultados)",
-    "fitness (55 resultados)",
+    "fitness (52 resultados)",
     "avena (60 resultados)",
-    "granola (64 resultados)",
+    "granola (67 resultados)",
     "merm (52 resultados)",
-    "merm-sa (63 resultados)",
+    "merm-sa (60 resultados)",
     "pan2 (48 resultados)",
-    "pan-int (60 resultados)",
-    "aceite2 (67 resultados)",
-    "oliva (72 resultados)",
-    "azucar (48 resultados)",
+    "pan-int (56 resultados)",
+    "aceite2 (63 resultados)",
+    "oliva (68 resultados)",
+    "azucar (55 resultados)",
     "stevia (60 resultados)",
-    "sal (64 resultados)",
-    "atun1 (52 resultados)",
-    "atun2 (60 resultados)",
-    "mayo-l (56 resultados)",
+    "sal (60 resultados)",
+    "atun1 (56 resultados)",
+    "atun2 (56 resultados)",
+    "mayo-l (52 resultados)",
     "manzana (44 resultados)",
     "pollo1 (32 resultados)",
-    "pollo2 (60 resultados)",
+    "pollo2 (64 resultados)",
     "vienesas (24 resultados)",
     "vienesas-pavo (44 resultados)",
     "jamon (48 resultados)",
-    "triton (24 resultados)",
-    "arroz-gall (59 resultados)",
+    "triton (20 resultados)",
+    "arroz-gall (60 resultados)",
     "ramitas (32 resultados)",
-    "mani (48 resultados)",
-    "sahne (40 resultados)",
+    "mani (55 resultados)",
+    "sahne (48 resultados)",
     "barra (76 resultados)",
-    "cloro (62 resultados)",
-    "shampoo (66 resultados)",
-    "desodorante (114 resultados)",
-    "jabon (74 resultados)",
+    "cloro (48 resultados)",
+    "shampoo (55 resultados)",
+    "desodorante (108 resultados)",
+    "jabon (68 resultados)",
     "gel (28 resultados)",
     "panal1 (12 resultados)",
-    "leche-svelty (52 resultados)",
+    "leche-svelty (44 resultados)",
     "leche-polvo2 (52 resultados)",
-    "leche-almendra (64 resultados)",
-    "leche-evap (52 resultados)",
+    "leche-almendra (60 resultados)",
+    "leche-evap (48 resultados)",
     "yog-nat (36 resultados)",
     "yog-pack (72 resultados)",
     "postre-leche (48 resultados)",
     "flan (44 resultados)",
-    "queso-chanco (68 resultados)",
+    "queso-chanco (64 resultados)",
     "queso-fresco (52 resultados)",
     "queso-crema2 (60 resultados)",
-    "margarina (60 resultados)"
+    "margarina (48 resultados)"
    ],
    "fuente": "web",
    "buscados": 344,
-   "conPrecio": 145,
+   "conPrecio": 144,
    "estado": "ok"
   },
   "santaisabel": {
@@ -435,11 +435,11 @@
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmwwtgkg8\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/3h68ui0o0u1v",
      "pistas": [
       "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
       "https://api.whatsapp.com/send/?phone=56950131501\\",
-      "/.well-known/ai-plugin.json\\",
       "/busca?fq=H%3A7530\\",
       "/busca?fq=H%3A9370\\",
       "/limpieza/pisos-y-muebles/limpia-alfombras-y-tapices\\",
@@ -504,15 +504,15 @@
      "status": 200,
      "productos": 144,
      "ejemplos": [
-      "Leche Cuisine & Co Entera 1 L · $900",
-      "Pack 12 un. Leche Cuisine & Co Entera 1 L · $10800",
+      "Leche Cuisine & Co Entera 1 L · $990",
+      "Leche Soprole Sin Lactosa Entera 1 L · $1245",
       "Leche Soprole Entera Natural 1 L · $1090",
-      "Leche Soprole Sin Lactosa Entera 1 L · $1200"
+      "Leche Colun Entera 1 L · $1080"
      ],
      "ejemplo": {
       "name": "Leche Cuisine & Co Entera 1 L",
       "brand": "Cuisine & Co",
-      "v": 900,
+      "v": 990,
       "l": null,
       "card": {},
       "ean": null,
@@ -570,13 +570,13 @@
      "id": "nectar",
      "rinde": "Watt's · Néctar Durazno · 1,5 L",
      "tienda": "Néctar Watt's Durazno 1.5 L",
-     "precio": 1430
+     "precio": 1575
     },
     {
      "id": "agua",
      "rinde": "Cachantun · Agua Mineral Sin Gas · 1,6 L",
      "tienda": "Agua Mineral Cachantun Sin Gas 1.6 L",
-     "precio": 750
+     "precio": 845
     },
     {
      "id": "te2",
@@ -618,7 +618,7 @@
      "id": "arroz2",
      "rinde": "Miraflores · Arroz Grado 1 · 1 kg",
      "tienda": "Arroz Grado 2 Miraflores Grano Largo y Laminado 1 kg",
-     "precio": 1824
+     "precio": 2280
     },
     {
      "id": "arroz-int",
@@ -648,7 +648,7 @@
      "id": "aceite",
      "rinde": "Belmont · Aceite Vegetal · 1 L",
      "tienda": "Aceite Vegetal Belmont 1 L",
-     "precio": 2190
+     "precio": 2250
     },
     {
      "id": "harina",
@@ -696,7 +696,7 @@
      "id": "palta",
      "rinde": "Granel · Palta Hass · 1 kg",
      "tienda": "Palta Hass Malla 1 kg",
-     "precio": 1990
+     "precio": 3590
     },
     {
      "id": "lechuga",
@@ -714,13 +714,13 @@
      "id": "limon",
      "rinde": "Granel · Limón · 1 kg",
      "tienda": "Limón Malla 1 kg",
-     "precio": 895
+     "precio": 1550
     },
     {
      "id": "molida",
      "rinde": "Granel · Carne Molida 4% Grasa · 500 g",
      "tienda": "Carne Molida de Vacuno Congelada 4% Grasa Cuisine & Co 500 g",
-     "precio": 7990
+     "precio": 6390
     },
     {
      "id": "soda",
@@ -750,19 +750,19 @@
      "id": "papel2",
      "rinde": "Confort · Papel Higiénico Doble Hoja · 12 rollos",
      "tienda": "Papel Higiénico Confort Rendiplus Doble Hoja 27 m 12 un.",
-     "precio": 4698
+     "precio": 4990
     },
     {
      "id": "toalla",
      "rinde": "Elite · Toalla de Papel · 2 rollos",
      "tienda": "Toalla de Papel Elite Deco 20 m 2 un.",
-     "precio": 2438
+     "precio": 2990
     },
     {
      "id": "deter1",
      "rinde": "Omo · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Omo Piel Sensible Recarga 3 L",
-     "precio": 8358
+     "tienda": "Detergente Líquido Omo Ultra Power Recarga 3 L",
+     "precio": 8490
     }
    ],
    "sin": [
@@ -776,13 +776,13 @@
     "huevos2 (16 resultados)",
     "coca (24 resultados)",
     "coca-zero (16 resultados)",
-    "fanta (40 resultados)",
-    "fanta-zero (24 resultados)",
+    "fanta (36 resultados)",
+    "fanta-zero (20 resultados)",
     "nectar-light (32 resultados)",
     "zuko (24 resultados)",
-    "agua2 (24 resultados)",
+    "agua2 (20 resultados)",
     "te1 (60 resultados)",
-    "cafe2 (28 resultados)",
+    "cafe2 (32 resultados)",
     "chocapic (32 resultados)",
     "fitness (24 resultados)",
     "avena (40 resultados)",
@@ -798,18 +798,18 @@
     "sal (36 resultados)",
     "atun1 (36 resultados)",
     "atun2 (24 resultados)",
-    "porotos (48 resultados)",
+    "porotos (52 resultados)",
     "salsa2 (28 resultados)",
     "mayo-l (32 resultados)",
     "manzana (36 resultados)",
-    "pollo1 (32 resultados)",
-    "pollo2 (12 resultados)",
+    "pollo1 (24 resultados)",
+    "pollo2 (16 resultados)",
     "vienesas (36 resultados)",
     "vienesas-pavo (8 resultados)",
     "jamon (28 resultados)",
     "triton (20 resultados)",
     "arroz-gall (32 resultados)",
-    "ramitas (28 resultados)",
+    "ramitas (24 resultados)",
     "mani (36 resultados)",
     "sahne (28 resultados)",
     "barra (12 resultados)",
@@ -820,12 +820,12 @@
     "gel (4 resultados)",
     "panal1 (8 resultados)",
     "panal2 (8 resultados)",
-    "leche-svelty (40 resultados)",
+    "leche-svelty (36 resultados)",
     "leche-sl-soprole (100 resultados)",
     "leche-polvo2 (48 resultados)",
     "leche-almendra (32 resultados)",
     "leche-evap (32 resultados)",
-    "yog-nat (28 resultados)"
+    "yog-nat (36 resultados)"
    ],
    "fuente": "web",
    "buscados": 344,
@@ -842,9 +842,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=643aa26d-ed13-11f1-bc0b-70e5390c48f3\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"643aa26d-ed13-11f1-bc0b-70e5390c48f3\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=752c2b00-ee23-11f1-b1c0-80041754d0dd\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"752c2b00-ee23-11f1-b1c0-80041754d0dd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=643aa26d-ed13-11f1-bc0b-70e5390c48f3\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"643aa26d-ed13-11f1-bc0b-70e5390c48f3\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=643aa26d-ed"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=752c2b00-ee23-11f1-b1c0-80041754d0dd\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"752c2b00-ee23-11f1-b1c0-80041754d0dd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=752c2b00-ee"
     },
     {
      "tipo": "web",
@@ -854,9 +854,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=650ca6b1-ed13-11f1-985c-121fa1eb47b3\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"650ca6b1-ed13-11f1-985c-121fa1eb47b3\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=75de8ef5-ee23-11f1-ba95-80041754d0dd\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"75de8ef5-ee23-11f1-ba95-80041754d0dd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=650ca6b1-ed13-11f1-985c-121fa1eb47b3\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"650ca6b1-ed13-11f1-985c-121fa1eb47b3\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=650ca6b1-ed"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=75de8ef5-ee23-11f1-ba95-80041754d0dd\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"75de8ef5-ee23-11f1-ba95-80041754d0dd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=75de8ef5-ee"
     },
     {
      "tipo": "web",
@@ -1039,7 +1039,7 @@
      "id": "salsa1",
      "rinde": "Pomarola · Salsa de Tomate Italiana · 200 g",
      "tienda": "Salsa de tomate Pomarola italiana 200 g",
-     "precio": 850
+     "precio": 890
     },
     {
      "id": "salsa2",
@@ -1057,43 +1057,43 @@
      "id": "platano",
      "rinde": "Granel · Plátano · 1 kg",
      "tienda": "Plátano granel 500 g",
-     "precio": 447
+     "precio": 745
     },
     {
      "id": "tomate",
      "rinde": "Granel · Tomate · 1 kg",
      "tienda": "Tomate larga vida granel 500 g",
-     "precio": 627
+     "precio": 1045
     },
     {
      "id": "papa",
      "rinde": "Granel · Papa en Malla · 2 kg",
      "tienda": "Papas pequeñas malla 2 Kg",
-     "precio": 2154
+     "precio": 3590
     },
     {
      "id": "palta",
      "rinde": "Granel · Palta Hass · 1 kg",
      "tienda": "Palta hass chilena granel 500 g",
-     "precio": 1947
+     "precio": 3245
     },
     {
      "id": "lechuga",
      "rinde": "Granel · Lechuga Escarola · 1 un",
      "tienda": "Lechuga escarola bolsa 1 un",
-     "precio": 870
+     "precio": 1450
     },
     {
      "id": "cebolla",
      "rinde": "Granel · Cebolla · 1 kg",
      "tienda": "Cebollas granel 500 g",
-     "precio": 627
+     "precio": 1045
     },
     {
      "id": "limon",
      "rinde": "Granel · Limón · 1 kg",
      "tienda": "Limón granel 500 g",
-     "precio": 597
+     "precio": 995
     },
     {
      "id": "pollo1",
@@ -1217,9 +1217,9 @@
      "largo": 5896,
      "inicio": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
      "pistas": [
-      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_tk=WWYpXvJOGLJRYbmGv4C6fee5K.C4xTdDE8uMOylLsSw-1796080295-1.0.1.1-DW8zgtB2X23VynImIanl8DwvkpbWIYc6p694WA_Rslo",
-      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_f_tk=WWYpXvJOGLJRYbmGv4C6fee5K.C4xTdDE8uMOylLsSw-1796080295-1.0.1.1-DW8zgtB2X23VynImIanl8DwvkpbWIYc6p694WA_Rslo",
-      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_rt_tk=WWYpXvJOGLJRYbmGv4C6fee5K.C4xTdDE8uMOylLsSw-1796080295-1.0.1.1-DW8zgtB2X23VynImIanl8DwvkpbWIYc6p694WA_Rslo"
+      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_tk=KkgHk_0vC2pEm1m29gUTxsd..nu4uZkr8zRV9j9F6MY-1796197147-1.0.1.1-5lBbRFqdUBusLjN.FuF0k9CmQ0I_0lTdN4yYb32Uih4",
+      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_f_tk=KkgHk_0vC2pEm1m29gUTxsd..nu4uZkr8zRV9j9F6MY-1796197147-1.0.1.1-5lBbRFqdUBusLjN.FuF0k9CmQ0I_0lTdN4yYb32Uih4",
+      "/tottus-cl/buscar?Ntt=leche%20entera\\u0026__cf_chl_rt_tk=KkgHk_0vC2pEm1m29gUTxsd..nu4uZkr8zRV9j9F6MY-1796197147-1.0.1.1-5lBbRFqdUBusLjN.FuF0k9CmQ0I_0lTdN4yYb32Uih4"
      ]
     },
     {
@@ -1247,7 +1247,7 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Supermercado SuperBodega aCuenta | Precios Baratos Siempre",
-     "largo": 229420,
+     "largo": 229006,
      "inicio": "<!DOCTYPE html><html translate=\"no\" lang=\"es\" class=\"__variable_dd1b8f\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/css/23c7d4f1eddf20ab.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/s",
      "pistas": [
       "https://fonts.googleapis.com",
@@ -1266,18 +1266,19 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Supermercado SuperBodega aCuenta | Precios Baratos Siempre",
-     "largo": 607654,
+     "largo": 604962,
      "inicio": "<!DOCTYPE html><html translate=\"no\" lang=\"es\" class=\"__variable_dd1b8f\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Suppo",
      "pistas": [
       "/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Support%2FProduction%2Flogo_web_otros%2Bfondos_sba.png&amp;w=384&amp;q=75",
       "https://fonts.googleapis.com",
+      "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/cristian/Produccion/Super+bodega/Locales_y_horarios_SBA_2025_54933.pdf",
       "/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Support%2FProduction%2Flogo_web_otros%2Bfondos_sba.png\\u0026w=384\\u0026q=75\\",
-      "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/cristian/Produccion/Super+bodega/Locales_y_horarios_SBA_2025_54933.pdf\\",
+      "https://fonts.googleapis.com\\",
       "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/Andres_Jimenez_Support/Production/logo_web_otros+fondos_sba.png\\",
+      "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/cristian/Produccion/Super+bodega/Locales_y_horarios_SBA_2025_54933.pdf\\",
       "https://ecommerce-image-catalog.s3.amazonaws.com/Felipe/Super_Bodega/Marzo+-+2023/icon_acuentaCL.ico\\",
-      "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/cristian/Produccion/Super+bodega/Stock.pdf\\",
       "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/javier_support/Acuenta/logo+home.jpg\\",
-      "https://fonts.googleapis.com\\"
+      "https://ecommerce-image-catalog.s3.us-east-1.amazonaws.com/cristian/Produccion/Super+bodega/Stock.pdf\\"
      ],
      "muestra": "-y-tecnologia/modo-invierno/47/4714\\\",\\\"photoUrl\\\":null,\\\"imageUrl\\\":null,\\\"shortName\\\":\\\"Modo Invierno\\\",\\\"isFeatured\\\":false,\\\"isAssociatedToCatalog\\\":true,\\\"__typename\\\":\\\"CategoryModel\\\",\\\"subCategories\\\":null}]},{\\\"active\\\":true,\\\"boost\\\":6,\\\"hasChildren\\\":true,\\\"categoryNamesPath\\\":\\\"/Luka, dos y tres lukas\\\",\\\"isAvailableInHome\\\":true,\\\"level\\\":1,\\\"name\\\":\\\"Luka, dos y tres lukas\\\",\\\"path\\\":\\\"/60\\\",\\\"reference\\\":\\\"60\\\",\\\"slug\\\":\\\"luka-dos-y-tres-lukas/60\\\",\\\"photoUrl\\\":null,\\\"imageUrl\\\":\\\"https://images.lider.cl/wmtcl?source=url%5Bs3://AKIAI4VRLWMJL2JKXYKQ@lpi-bucket-of-things/wmtcl/art/ACuenta/app/Boton_1-2y3mil_todojunto_2.jpg%5D\\u0026sink\\\",\\\"shortName\\\":\\\"Ver todo\\\",\\\"isFeatured\\\":true,\\\"isAssociatedToCatalog\\\":false,\\\"__typename\\\":\\\"CategoryModel\\\",\\\"subCategories\\\":[{\\\"active\\\":true,\\\"boost\\\":1,\\\"hasChildren\\\":true,\\\"categoryNamesPath\\\":\\\"/Luka, dos y tres lukas/Productos a $1.000\\\",\\\"isAvailableInHome\\\":true,\\\"level\\\":2,\\\"name\\\":\\\"Productos a $1.000\\\",\\\"path\\\":\\\"/60/6001\\\",\\\"reference\\\":\\\"6001\\\",\\\"slug\\\":\\\"luka-dos-y-tres-lukas/productos-a-1000/60/6001\\\",\\\"photoUrl\\\":null,\\\"imageUrl\\\":\\\"https://images.lider.cl/wmtcl?source=url%5Bfile:ACuenta/NEWcate/1mil.jpg%5D\\u0026s"
     }
@@ -1295,9 +1296,9 @@
      "productos": 40,
      "ejemplos": [
       "Xumadol Paracetamol 1000 mg 20 Comprimidos · $7690",
-      "Paracetamol 100 mg Gotas 15 mL · $2152",
-      "Tramadol Clorhidrato 100 mg / mL Solución para Gotas Orales 20 mL · $4792",
-      "Betacort Cassara Betametasona 0,5 mg / mL Solucion Oral para Gotas 30 mL · $20632"
+      "Paracetamol 100 mg Gotas 15 mL · $2421",
+      "Tramadol Clorhidrato 100 mg / mL Solución para Gotas Orales 20 mL · $5391",
+      "Betacort Cassara Betametasona 0,5 mg / mL Solucion Oral para Gotas 30 mL · $23211"
      ],
      "ejemplo": {
       "name": "Xumadol Paracetamol 1000 mg 20 Comprimidos",
@@ -1324,37 +1325,37 @@
      "id": "desodorante",
      "rinde": "Rexona · Desodorante Aerosol · 150 ml",
      "tienda": "Desodorante en aerosol Men Invisible 150 ml",
-     "precio": 2995
+     "precio": 3594
     },
     {
      "id": "para-gen",
      "rinde": "Genérico · Paracetamol 500 mg · 16 comprimidos · 16 un",
      "tienda": "Paracetamol 500 mg 16 Comprimidos",
-     "precio": 672
+     "precio": 756
     },
     {
      "id": "ibu-gen",
      "rinde": "Genérico · Ibuprofeno 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 400 mg 20 Comprimidos",
-     "precio": 1264
+     "precio": 1422
     },
     {
      "id": "ibupirac",
      "rinde": "Ibupirac · Ibupirac 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibupirac LC Ibuprofeno 400 mg 20 Cápsulas Blandas",
-     "precio": 4992
+     "precio": 5616
     },
     {
      "id": "lora-gen",
      "rinde": "Genérico · Loratadina 10 mg · 30 comprimidos · 30 un",
      "tienda": "Loratadina 10 mg 30 Comprimidos",
-     "precio": 1104
+     "precio": 1242
     },
     {
      "id": "omepra",
      "rinde": "Genérico · Omeprazol 20 mg · 30 cápsulas · 30 un",
      "tienda": "Omeprazol 20 mg 30 Cápsulas con Gránulos",
-     "precio": 2152
+     "precio": 2421
     },
     {
      "id": "losartan",
@@ -1378,37 +1379,37 @@
      "id": "enjuague",
      "rinde": "Listerine · Enjuague Bucal · 500 ml",
      "tienda": "Enjuague Bucal Cuidado Total Con Fluor 500 mL",
-     "precio": 8043
+     "precio": 8113
     },
     {
      "id": "ibu-600",
      "rinde": "Genérico · Ibuprofeno 600 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 600 mg 20 Comprimidos",
-     "precio": 1752
+     "precio": 1971
     },
     {
      "id": "naproxeno",
      "rinde": "Genérico · Naproxeno 550 mg · 10 comprimidos · 10 un",
      "tienda": "Naproxeno de Sodio 550 mg 10 Comprimidos Recubiertos",
-     "precio": 2392
+     "precio": 2691
     },
     {
      "id": "ketoprofeno",
      "rinde": "Genérico · Ketoprofeno 100 mg · 20 cápsulas · 20 un",
      "tienda": "Relatene Ketoprofeno 100 mg 20 Comprimidos Recubiertos",
-     "precio": 7512
+     "precio": 8451
     },
     {
      "id": "aspirina",
      "rinde": "Bayer · Aspirina 500 mg · 20 comprimidos · 20 un",
      "tienda": "Aspirina Adulto Ácido Acetilsalicílico 500 mg 20 Comprimidos",
-     "precio": 2832
+     "precio": 3186
     },
     {
      "id": "cetirizina",
      "rinde": "Genérico · Cetirizina 10 mg · 30 comprimidos · 30 un",
      "tienda": "Cetirex Cetirizina 10 mg 30 Comprimidos Recubiertos",
-     "precio": 4750
+     "precio": 7371
     },
     {
      "id": "desloratadina",
@@ -1420,25 +1421,25 @@
      "id": "aerius",
      "rinde": "Aerius · Aerius 5 mg · 30 comprimidos · 30 un",
      "tienda": "Aerius Desloratadina 5 mg 30 Comprimidos Recubierto",
-     "precio": 16974
+     "precio": 25461
     },
     {
      "id": "loperamida",
      "rinde": "Genérico · Loperamida 2 mg · 6 comprimidos · 6 un",
      "tienda": "Loperamida 2 mg 6 Comprimidos",
-     "precio": 952
+     "precio": 1071
     },
     {
      "id": "suero-oral",
      "rinde": "Genérico · Sales de Rehidratación Oral · 4 sobres · 4 un",
      "tienda": "Sales para Rehidratación 90 Cloruro de Sodio 3,5 gr Polvo para Suspensión Oral 4 Sobres Sabor Limón",
-     "precio": 5752
+     "precio": 6471
     },
     {
      "id": "metformina",
      "rinde": "Genérico · Metformina 850 mg · 30 comprimidos · 30 un",
      "tienda": "Metformina 850 mg 30 Comprimidos",
-     "precio": 2712
+     "precio": 3051
     },
     {
      "id": "enalapril",
@@ -1450,7 +1451,7 @@
      "id": "atorvastatina",
      "rinde": "Genérico · Atorvastatina 20 mg · 30 comprimidos · 30 un",
      "tienda": "Atorvastatina 20 mg 30 Comprimidos",
-     "precio": 2072
+     "precio": 2331
     },
     {
      "id": "lipitor",
@@ -1462,37 +1463,37 @@
      "id": "amlodipino",
      "rinde": "Genérico · Amlodipino 10 mg · 30 comprimidos · 30 un",
      "tienda": "Amlodipino 10 mg 30 Comprimidos",
-     "precio": 2016
+     "precio": 2268
     },
     {
      "id": "sertralina",
      "rinde": "Genérico · Sertralina 50 mg · 30 comprimidos · 30 un",
      "tienda": "Sertralina 50 mg 30 Comprimidos",
-     "precio": 2872
+     "precio": 3231
     },
     {
      "id": "amoxicilina",
      "rinde": "Genérico · Amoxicilina 500 mg · 21 cápsulas · 21 un",
      "tienda": "Amoxicilina 500 mg 21 Cápsulas",
-     "precio": 3992
+     "precio": 4491
     },
     {
      "id": "clotrimazol",
      "rinde": "Genérico · Clotrimazol Crema 1% · 20 g",
      "tienda": "Clotrimazol 1% Crema Tópica 20 gr",
-     "precio": 1592
+     "precio": 1791
     },
     {
      "id": "ambroxol",
      "rinde": "Genérico · Ambroxol Jarabe 30 mg/5 ml · 100 ml",
      "tienda": "Tocalm Adulto Ambroxol 30 mg/5mL Jarabe 100 mL",
-     "precio": 3432
+     "precio": 3690
     },
     {
      "id": "multivitaminico",
      "rinde": "Centrum · Multivitamínico · 30 comprimidos · 30 un",
      "tienda": "Centrum Multivitaminico / Multimineral 30 Comprimidos Recubiertos",
-     "precio": 10297
+     "precio": 13239
     },
     {
      "id": "magnesio",
@@ -1515,8 +1516,8 @@
     {
      "id": "test-embarazo",
      "rinde": "Genérico · Test de Embarazo · 1 un",
-     "tienda": "Scanmed Test de Embarazo 99% de Exactitud 1 Unidad",
-     "precio": 5990
+     "tienda": "Scanmed Test de Embarazo HCG 1 Unidad",
+     "precio": 4990
     }
    ],
    "sin": [
@@ -1579,7 +1580,7 @@
     "parches (12 resultados)",
     "gasa (0 resultados)",
     "preservativos (2 resultados)",
-    "protector2 (13 resultados)"
+    "protector2 (9 resultados)"
    ],
    "fuente": "cruzverde-api",
    "buscados": 99,
@@ -1591,7 +1592,7 @@
     {
      "tipo": "algolia",
      "url": "(API)",
-     "error": "Algolia GM3RP06HJG: ningún índice respondió (sb_variant_production, sb_variant_prod, sb_variant_cl, title_modal_add_product, modal_products_quote, update_quote_products, product_id, search, SEARCH, va",
+     "error": "Algolia GM3RP06HJG: ningún índice respondió (sb_variant_production, sb_variant_prod, sb_variant_cl, title_modal_add_product, search, modal_products_quote, update_quote_products, product_id, SEARCH, va",
      "algolia": {
       "app": "GM3RP06HJG",
       "tieneClave": true,
@@ -1600,10 +1601,10 @@
        "sb_variant_prod",
        "sb_variant_cl",
        "title_modal_add_product",
+       "search",
        "modal_products_quote",
        "update_quote_products",
        "product_id",
-       "search",
        "SEARCH",
        "variant_id",
        "products",
@@ -1629,7 +1630,7 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Salcobrand",
-     "largo": 26951,
+     "largo": 27005,
      "inicio": "<!DOCTYPE html><html lang=\"es\"><head data-hook=\"inside_head\"><meta charset=\"utf-8\" /><meta content=\"width=device-width, initial-scale=1.0, maximum-scale=1\" name=\"viewport\" /><meta content=\"telephone=no\" name=\"format-detection\" /><title>Salcobrand</title><!-- Inicio del aviso de consentimiento de coo",
      "pistas": [
       "https://salcobrand.cl/search_result",
@@ -1639,6 +1640,7 @@
       "/catalogos",
       "/mi-salcobrand-productos",
       "https://static.salcobrand.cl/packs/search_bar-ff1dc97598e259983d34.js",
+      "https://salcobrand.cl/products/daily-biotic-3-bx-bariatrico",
       "https://static.salcobrand.cl/packs/search_result-1e680be496e9eec09370.js"
      ],
      "algolia": "ass=\"nav navbar-nav shop-menu shop-menu-btn\"><li class=\"mobile-menu\"><nav class=\"new-nav\" id=\"nav-menu\"></nav></li></ul></nav></div></div><div class=\"algolia__searchbar container__hidden-mobile\" id=\"algolia-search-bar\"></div><div class=\"icon-menu\"><ul class=\"navbar-nav navbar-right list-inline icons-list\"><li class=\"user-options hidden-lg hidden-md\"><span></span></li><li class=\"user-options hidden"
@@ -1667,15 +1669,15 @@
      "status": 200,
      "productos": 22,
      "ejemplos": [
-      "Paracetamol 500 mg x 16 Comprimidos · $618",
-      "Paracetamol 500mg. Caja 16 Comp.Ad. · $618",
-      "Gesidol Paracetamol 1gr 20 Comprimidos · $6990",
-      "Paracetamol 100 mg/mL x 15 mL Solución Oral Para Gotas · $2420"
+      "Paracetamol 500 mg x 16 Comprimidos · $1559",
+      "Paracetamol 500mg. Caja 16 Comp.Ad. · $1559",
+      "Gesidol Paracetamol 1gr 20 Comprimidos · $10509",
+      "Paracetamol 100 mg/mL x 15 mL Solución Oral Para Gotas · $3249"
      ],
      "ejemplo": {
       "name": "Paracetamol 500 mg x 16 Comprimidos",
       "brand": "Chile",
-      "v": 618,
+      "v": 1559,
       "l": null,
       "card": {},
       "ean": null,
@@ -1696,38 +1698,38 @@
     {
      "id": "desodorante",
      "rinde": "Rexona · Desodorante Aerosol · 150 ml",
-     "tienda": "Rexona Clinical Desodorante en aerosol Sin Perfume 150 ml",
-     "precio": 6499
+     "tienda": "Desodorante Antitranspirante Rexona Men Ocean Rush Aerosol 150 ml",
+     "precio": 6809
     },
     {
      "id": "para-gen",
      "rinde": "Genérico · Paracetamol 500 mg · 16 comprimidos · 16 un",
      "tienda": "Paracetamol 500 mg x 16 Comprimidos",
-     "precio": 618
+     "precio": 1559
     },
     {
      "id": "kitadol",
      "rinde": "Kitadol · Kitadol 500 mg · 24 comprimidos · 24 un",
      "tienda": "Kitadol 500 mg x 24 Comprimidos",
-     "precio": 1390
+     "precio": 1559
     },
     {
      "id": "ibu-gen",
      "rinde": "Genérico · Ibuprofeno 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 400 mg x 20 Comprimidos Recubiertos ASCEND",
-     "precio": 1430
+     "precio": 2449
     },
     {
      "id": "ibupirac",
      "rinde": "Ibupirac · Ibupirac 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibupirac LC 400 mg x 20 Cápsulas Blandas",
-     "precio": 4990
+     "precio": 6649
     },
     {
      "id": "losartan",
      "rinde": "Genérico · Losartán 50 mg · 30 comprimidos · 30 un",
      "tienda": "Losartan Potasico 50 mg x 30 Comprimidos Recubiertos",
-     "precio": 1528
+     "precio": 1799
     },
     {
      "id": "protector",
@@ -1744,8 +1746,8 @@
     {
      "id": "cepillo",
      "rinde": "Colgate · Cepillo de Dientes Suave · 2 un · 2 un",
-     "tienda": "Cepillo de Dientes Colgate Total Limpieza Espumosa Suave 2 un",
-     "precio": 6529
+     "tienda": "Cepillo de Dientes Colgate Twister Fresh Suave 2 un",
+     "precio": 3929
     },
     {
      "id": "enjuague",
@@ -1754,76 +1756,64 @@
      "precio": 11649
     },
     {
-     "id": "toallas-higienicas",
-     "rinde": "Kotex · Toallas Higiénicas · 16 un · 16 un",
-     "tienda": "Toallas Higiénicas Kotex Ultrafina Suave Con Alas 16 un",
-     "precio": 4149
+     "id": "desodorante3",
+     "rinde": "Dove · Desodorante Roll-On · 50 ml",
+     "tienda": "Desodorante Dove Original Roll On 50 mL",
+     "precio": 4049
     },
     {
      "id": "afeitadora",
      "rinde": "Gillette · Máquinas de Afeitar · 2 un · 2 un",
-     "tienda": "Máquina de Afeitar Gillette Venus Íntima 2 un",
-     "precio": 4959
+     "tienda": "Repuesto Máquina de Afeitar Mujer Gillette Venus Breeze 2 Un",
+     "precio": 8719
     },
     {
      "id": "ibu-600",
      "rinde": "Genérico · Ibuprofeno 600 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 600 mg x 20 Comprimidos CHILE",
-     "precio": 1721
+     "precio": 3849
     },
     {
      "id": "naproxeno",
      "rinde": "Genérico · Naproxeno 550 mg · 10 comprimidos · 10 un",
      "tienda": "Naproxeno Sodico 550 mg x 10 Comprimidos Recubiertos ANDROMACO S.A.",
-     "precio": 2506
-    },
-    {
-     "id": "aspirina",
-     "rinde": "Bayer · Aspirina 500 mg · 20 comprimidos · 20 un",
-     "tienda": "Aspirina 500Mg Caja 20 Comprimidos Adultos",
-     "precio": 3659
+     "precio": 4249
     },
     {
      "id": "cetirizina",
      "rinde": "Genérico · Cetirizina 10 mg · 30 comprimidos · 30 un",
      "tienda": "Cetirizina Diclorhidrato 10 mg x 30 Comprimidos Recubiertos",
-     "precio": 3598
-    },
-    {
-     "id": "desloratadina",
-     "rinde": "Genérico · Desloratadina 5 mg · 30 comprimidos · 30 un",
-     "tienda": "Desloratadina 5 mg x 30 Comprimidos Recubiertos ASCEND",
-     "precio": 8049
+     "precio": 4799
     },
     {
      "id": "aerius",
      "rinde": "Aerius · Aerius 5 mg · 30 comprimidos · 30 un",
      "tienda": "Aerius 5 mg x 30 Comprimidos Recubiertos",
-     "precio": 16990
+     "precio": 28769
     },
     {
      "id": "loperamida",
      "rinde": "Genérico · Loperamida 2 mg · 6 comprimidos · 6 un",
      "tienda": "Loperamida Clorhidrato 2 mg x 6 Comprimidos CHILE",
-     "precio": 876
+     "precio": 1949
     },
     {
      "id": "metformina",
      "rinde": "Genérico · Metformina 850 mg · 30 comprimidos · 30 un",
      "tienda": "Metformina 850 mg Caja x 30 Comprimidos Recubiertos",
-     "precio": 3050
+     "precio": 3869
     },
     {
      "id": "enalapril",
      "rinde": "Genérico · Enalapril 10 mg · 30 comprimidos · 30 un",
      "tienda": "ENALTEN Enalapril maleato 10 mg 30 comprimidos",
-     "precio": 20144
+     "precio": 23699
     },
     {
      "id": "lipitor",
      "rinde": "Lipitor · Lipitor 20 mg · 30 comprimidos · 30 un",
      "tienda": "Lipitor 20 mg x 30 Comprimidos Recubiertos",
-     "precio": 53519
+     "precio": 89199
     },
     {
      "id": "sertralina",
@@ -1835,7 +1825,7 @@
      "id": "amoxicilina",
      "rinde": "Genérico · Amoxicilina 500 mg · 21 cápsulas · 21 un",
      "tienda": "AMOVAL Amoxicilina 500 mg 21 comprimidos",
-     "precio": 25440
+     "precio": 29929
     },
     {
      "id": "multivitaminico",
@@ -1853,13 +1843,13 @@
      "id": "melatonina",
      "rinde": "Genérico · Melatonina 3 mg · 30 comprimidos · 30 un",
      "tienda": "Melatonina 3 mg Arama Natural Products 30 Cápsulas",
-     "precio": 7566
+     "precio": 8899
     },
     {
      "id": "test-embarazo",
      "rinde": "Genérico · Test de Embarazo · 1 un",
      "tienda": "Test de Embarazo Baby Test 1 un",
-     "precio": 4995
+     "precio": 6719
     },
     {
      "id": "crema-manos",
@@ -1871,68 +1861,68 @@
    "sin": [
     "shampoo (5 resultados)",
     "jabon (0 resultados)",
-    "gel (2 resultados)",
-    "panal1 (3 resultados)",
+    "gel (1 resultados)",
+    "panal1 (4 resultados)",
     "panal2 (1 resultados)",
     "para-inf (2 resultados)",
-    "lora-gen (2 resultados)",
-    "clarityne (24 resultados)",
+    "lora-gen (0 resultados)",
+    "clarityne (22 resultados)",
     "omepra (1 resultados)",
-    "tapsin (2 resultados)",
+    "tapsin (1 resultados)",
     "vitc (1 resultados)",
-    "mascarilla (1 resultados)",
+    "mascarilla (0 resultados)",
     "termometro (0 resultados)",
     "papel-3 (1 resultados)",
-    "panuelos (7 resultados)",
+    "panuelos (4 resultados)",
     "desinfectante (0 resultados)",
-    "pasta-dental2 (1 resultados)",
-    "pasta-dental3 (5 resultados)",
-    "hilo-dental (10 resultados)",
-    "shampoo2 (5 resultados)",
-    "shampoo3 (2 resultados)",
-    "acondicionador (1 resultados)",
+    "pasta-dental2 (0 resultados)",
+    "pasta-dental3 (4 resultados)",
+    "hilo-dental (11 resultados)",
+    "shampoo2 (2 resultados)",
+    "shampoo3 (0 resultados)",
+    "acondicionador (0 resultados)",
     "jabon-barra (2 resultados)",
-    "desodorante2 (13 resultados)",
-    "desodorante3 (3 resultados)",
-    "tampones (4 resultados)",
+    "desodorante2 (5 resultados)",
+    "toallas-higienicas (2 resultados)",
+    "tampones (2 resultados)",
     "panal3 (1 resultados)",
     "panal-adulto (17 resultados)",
     "leche-formula (0 resultados)",
     "compota (0 resultados)",
     "papilla (0 resultados)",
     "shampoo-bebe (0 resultados)",
-    "para-500-24 (10 resultados)",
-    "para-1g (4 resultados)",
-    "panadol (3 resultados)",
-    "ibu-inf (5 resultados)",
+    "para-500-24 (8 resultados)",
+    "para-1g (3 resultados)",
+    "panadol (2 resultados)",
+    "ibu-inf (2 resultados)",
     "ketoprofeno (1 resultados)",
-    "aspirina-gen (4 resultados)",
+    "aspirina (0 resultados)",
+    "aspirina-gen (2 resultados)",
     "zyrtec (1 resultados)",
-    "omeprazol-28 (2 resultados)",
-    "lansoprazol (2 resultados)",
+    "desloratadina (10 resultados)",
+    "omeprazol-28 (1 resultados)",
+    "lansoprazol (1 resultados)",
     "famotidina (1 resultados)",
-    "sal-fruta (3 resultados)",
-    "viadil (3 resultados)",
+    "sal-fruta (2 resultados)",
+    "viadil (2 resultados)",
     "suero-oral (1 resultados)",
     "atorvastatina (6 resultados)",
-    "levotiroxina (4 resultados)",
-    "amlodipino (19 resultados)",
-    "clotrimazol (1 resultados)",
-    "diclofenaco-gel (1 resultados)",
-    "voltaren (24 resultados)",
+    "levotiroxina (3 resultados)",
+    "amlodipino (17 resultados)",
+    "clotrimazol (0 resultados)",
+    "diclofenaco-gel (0 resultados)",
+    "voltaren (22 resultados)",
     "antigripal2 (1 resultados)",
     "jarabe-tos (3 resultados)",
     "ambroxol (1 resultados)",
     "pastillas-garganta (1 resultados)",
     "suero-fisiologico (2 resultados)",
-    "gotas-ojos (7 resultados)",
-    "vitd (2 resultados)",
-    "omega3 (12 resultados)",
-    "alcohol-70 (2 resultados)"
+    "gotas-ojos (1 resultados)",
+    "vitd (1 resultados)"
    ],
    "fuente": "web",
    "buscados": 99,
-   "conPrecio": 30,
+   "conPrecio": 28,
    "estado": "ok"
   },
   "simi": {
@@ -1943,16 +1933,16 @@
      "status": 206,
      "productos": 30,
      "ejemplos": [
-      "Tapsin paracetamol 500 mg 24 comprimidos · $900",
-      "Paracetamol 500 mg 16 comprimidos · $360",
-      "Tral P paracetamol 325 mg tramadol 37,5 mg 30 comprimidos recubiertos · $5850",
-      "Dropol paracetamol 1 g 20 comprimidos · $4470"
+      "Tapsin paracetamol 500 mg 24 comprimidos · $1200",
+      "Paracetamol 500 mg 16 comprimidos · $480",
+      "Tral P paracetamol 325 mg tramadol 37,5 mg 30 comprimidos recubiertos · $7800",
+      "Dropol paracetamol 1 g 20 comprimidos · $5960"
      ],
      "ejemplo": {
       "name": "Tapsin paracetamol 500 mg 24 comprimidos",
       "brand": "MAVER",
-      "v": 900,
-      "l": 1200,
+      "v": 1200,
+      "l": null,
       "card": {},
       "ean": null,
       "img": "https://farmaciasdeldrsimicl.vteximg.com.br/arquivos/ids/159596-300-300/CH5296-1_.jpg?v=638884622582900000",
@@ -1967,175 +1957,175 @@
      "id": "para-gen",
      "rinde": "Genérico · Paracetamol 500 mg · 16 comprimidos · 16 un",
      "tienda": "Paracetamol 500 mg 16 comprimidos",
-     "precio": 360
+     "precio": 480
     },
     {
      "id": "ibu-gen",
      "rinde": "Genérico · Ibuprofeno 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 400 mg 20 comprimidos",
-     "precio": 690
+     "precio": 920
     },
     {
      "id": "ibupirac",
      "rinde": "Ibupirac · Ibupirac 400 mg · 20 comprimidos · 20 un",
      "tienda": "Ibupirac LC ibuprofeno 400 mg 20 cápsulas blandas",
-     "precio": 2970
+     "precio": 3960
     },
     {
      "id": "lora-gen",
      "rinde": "Genérico · Loratadina 10 mg · 30 comprimidos · 30 un",
      "tienda": "Loratadina 10 mg 30 comprimidos",
-     "precio": 600
+     "precio": 800
     },
     {
      "id": "omepra",
      "rinde": "Genérico · Omeprazol 20 mg · 30 cápsulas · 30 un",
      "tienda": "Omeprazol 20 mg 30 cápsulas con gránulos con recubrimiento entérico",
-     "precio": 1170
+     "precio": 1560
     },
     {
      "id": "losartan",
      "rinde": "Genérico · Losartán 50 mg · 30 comprimidos · 30 un",
      "tienda": "Losartán potásico 50 mg 30 comprimidos recubiertos",
-     "precio": 1170
+     "precio": 1560
     },
     {
      "id": "afeitadora",
      "rinde": "Gillette · Máquinas de Afeitar · 2 un · 2 un",
      "tienda": "Gillette Venus extra suave máquina de afeitar extra suave 2 unidades",
-     "precio": 4380
+     "precio": 5840
     },
     {
      "id": "para-500-24",
      "rinde": "Genérico · Paracetamol 500 mg · 24 comprimidos · 24 un",
      "tienda": "Tapsin paracetamol 500 mg 24 comprimidos",
-     "precio": 900
+     "precio": 1200
     },
     {
      "id": "ibu-600",
      "rinde": "Genérico · Ibuprofeno 600 mg · 20 comprimidos · 20 un",
      "tienda": "Ibuprofeno 600 mg 20 comprimidos recubiertos",
-     "precio": 900
+     "precio": 1200
     },
     {
      "id": "naproxeno",
      "rinde": "Genérico · Naproxeno 550 mg · 10 comprimidos · 10 un",
      "tienda": "Naproxeno 550 mg 10 comprimidos recubiertos",
-     "precio": 1470
+     "precio": 1960
     },
     {
      "id": "aspirina",
      "rinde": "Bayer · Aspirina 500 mg · 20 comprimidos · 20 un",
      "tienda": "Aspirina ácido acetilsalicílico 500 mg 20 comprimidos",
-     "precio": 1770
+     "precio": 2360
     },
     {
      "id": "cetirizina",
      "rinde": "Genérico · Cetirizina 10 mg · 30 comprimidos · 30 un",
      "tienda": "Rigotax cetirizina 10 mg 30 comprimidos recubiertos",
-     "precio": 3000
+     "precio": 4000
     },
     {
      "id": "desloratadina",
      "rinde": "Genérico · Desloratadina 5 mg · 30 comprimidos · 30 un",
      "tienda": "NeoAlledryl desloratadina 5 mg 30 comprimidos recubiertos",
-     "precio": 2160
+     "precio": 2880
     },
     {
      "id": "loperamida",
      "rinde": "Genérico · Loperamida 2 mg · 6 comprimidos · 6 un",
      "tienda": "Loperamida 2 mg 6 comprimidos",
-     "precio": 510
+     "precio": 680
     },
     {
      "id": "metformina",
      "rinde": "Genérico · Metformina 850 mg · 30 comprimidos · 30 un",
      "tienda": "Metformina 850 mg 30 comprimidos recubiertos",
-     "precio": 1950
+     "precio": 2600
     },
     {
      "id": "atorvastatina",
      "rinde": "Genérico · Atorvastatina 20 mg · 30 comprimidos · 30 un",
      "tienda": "Atorvastatina 20 mg 30 comprimidos recubiertos",
-     "precio": 1260
+     "precio": 1680
     },
     {
      "id": "amlodipino",
      "rinde": "Genérico · Amlodipino 10 mg · 30 comprimidos · 30 un",
      "tienda": "Amlodipino 10 mg 30 comprimidos",
-     "precio": 1320
+     "precio": 1760
     },
     {
      "id": "sertralina",
      "rinde": "Genérico · Sertralina 50 mg · 30 comprimidos · 30 un",
      "tienda": "Sertralina 50 mg 30 comprimidos recubiertos",
-     "precio": 1800
+     "precio": 2400
     },
     {
      "id": "amoxicilina",
      "rinde": "Genérico · Amoxicilina 500 mg · 21 cápsulas · 21 un",
      "tienda": "Amoxicilina 500 mg 21 cápsulas",
-     "precio": 2100
+     "precio": 2800
     },
     {
      "id": "clotrimazol",
      "rinde": "Genérico · Clotrimazol Crema 1% · 20 g",
      "tienda": "Clotrimazol 1 % crema 20 g",
-     "precio": 480
+     "precio": 640
     },
     {
      "id": "ambroxol",
      "rinde": "Genérico · Ambroxol Jarabe 30 mg/5 ml · 100 ml",
      "tienda": "Tocalm ambroxol 30 mg/5 mL jarabe adulto 100 mL",
-     "precio": 2550
+     "precio": 3400
     },
     {
      "id": "multivitaminico",
      "rinde": "Centrum · Multivitamínico · 30 comprimidos · 30 un",
      "tienda": "Centrum mini multivitaminico multimineral 30 comprimidos masticables",
-     "precio": 7860
+     "precio": 10480
     },
     {
      "id": "magnesio",
      "rinde": "Genérico · Magnesio · 60 comprimidos · 60 un",
      "tienda": "Dokal colágeno fortificado en calcio y magnesio 60 cápsulas",
-     "precio": 3150
+     "precio": 4200
     },
     {
      "id": "omega3",
      "rinde": "Genérico · Omega 3 · 60 cápsulas · 60 un",
      "tienda": "Simi Omega Plus omega 3,6,9 60 cápsulas blandas",
-     "precio": 3660
+     "precio": 4880
     },
     {
      "id": "melatonina",
      "rinde": "Genérico · Melatonina 3 mg · 30 comprimidos · 30 un",
      "tienda": "Melatonina 3 mg 30 cápsulas",
-     "precio": 2940
+     "precio": 3920
     },
     {
      "id": "alcohol-70",
      "rinde": "Genérico · Alcohol 70% · 250 ml",
      "tienda": "Alcohol desnaturalizado 0,7 v/v solución tópica 250 mL",
-     "precio": 1650
+     "precio": 2200
     },
     {
      "id": "gasa",
      "rinde": "Genérico · Gasa Estéril · 10 un · 10 un",
      "tienda": "First care gasa no tejida esteril tamaño 10 cm x 10 cm 2 unidades",
-     "precio": 420
+     "precio": 560
     },
     {
      "id": "test-embarazo",
      "rinde": "Genérico · Test de Embarazo · 1 un",
      "tienda": "Test de embarazo en un paso 1 unidad",
-     "precio": 1140
+     "precio": 1520
     },
     {
      "id": "protector-gen",
      "rinde": "Genérico · Protector Solar FPS 50 · 120 ml",
      "tienda": "Sunwork protector solar FPS 50 en spray 120 mL",
-     "precio": 4800
+     "precio": 6400
     }
    ],
    "sin": [
