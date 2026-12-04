@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-24",
+ "actualizado": "2026-11-30",
  "nota": "Descuentos de tarjetas verificados por el equipo en la página de beneficios de cada banco. days: 0=domingo, 1=lunes ... 6=sábado (vacío = todos los días). pct = % de descuento, tope y min en pesos. Las reglas vencidas (hasta) se ignoran solas. Copia el ejemplo dentro de reglas con datos reales.",
  "reglas": [
   {
@@ -136,25 +136,6 @@
    "banco": "cencosud",
    "card": "cencosud",
    "chains": [
-    "jumbo",
-    "cruzverde"
-   ],
-   "days": [],
-   "pct": 25,
-   "tope": 0,
-   "min": 0,
-   "hasta": "",
-   "fuente": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cruz-verde",
-   "texto": "25% dcto en Farmacia Cruz Verde | Tarjeta Cencosud Scotiabank · Menú de Navegación Moderno y Accesible · -- · Tarjeta Cencosud Scotiabank · Seguros Cencosud Scotiabank · Jumbo · Paris",
-   "detectado": "2026-11-24",
-   "auto": true,
-   "revisar": "no se detectaron los días",
-   "id": "ee83f8f917-cencosud"
-  },
-  {
-   "banco": "cencosud",
-   "card": "cencosud",
-   "chains": [
     "jumbo"
    ],
    "days": [],
@@ -204,6 +185,124 @@
    "auto": true,
    "revisar": "no se detectaron los días",
    "id": "c69bbbbeae-cmr"
+  },
+  {
+   "banco": "cencosud",
+   "card": "cencosud",
+   "chains": [
+    "cruzverde"
+   ],
+   "days": [],
+   "pct": 25,
+   "tope": 0,
+   "min": 0,
+   "hasta": "",
+   "fuente": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cruz-verde",
+   "texto": "25% dcto en Farmacia Cruz Verde | Tarjeta Cencosud Scotiabank · Menú de Navegación Moderno y Accesible · -- · Tarjeta Cencosud Scotiabank · Seguros Cencosud Scotiabank · Jumbo · Paris",
+   "detectado": "2026-11-30",
+   "auto": true,
+   "revisar": "no se detectaron los días",
+   "id": "f194b917b2-cencosud"
+  },
+  {
+   "banco": "falabella",
+   "card": "falabella-deb",
+   "chains": [
+    "tottus"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pct": 50,
+   "tope": 0,
+   "min": 0,
+   "hasta": "",
+   "fuente": "https://www.bancofalabella.cl/descuentos/detalle/black-tottus-congelados",
+   "texto": "Cerrar · Lo más buscado · Elite - Beneficios Regiones - Beneficios Restaurantes Antojos Mercado Viajes · Black Tottus Congelados · Tottus.cl · Hasta · 50% · descuento · Todos los días · Disfruta de tu beneficio en Tottus.cl",
+   "detectado": "2026-11-30",
+   "auto": true,
+   "id": "821d4dca89-falabella-deb"
+  },
+  {
+   "banco": "falabella",
+   "card": "cmr",
+   "chains": [
+    "tottus"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pct": 50,
+   "tope": 0,
+   "min": 0,
+   "hasta": "",
+   "fuente": "https://www.bancofalabella.cl/descuentos/detalle/black-tottus-congelados",
+   "texto": "Cerrar · Lo más buscado · Elite - Beneficios Regiones - Beneficios Restaurantes Antojos Mercado Viajes · Black Tottus Congelados · Tottus.cl · Hasta · 50% · descuento · Todos los días · Disfruta de tu beneficio en Tottus.cl",
+   "detectado": "2026-11-30",
+   "auto": true,
+   "id": "821d4dca89-cmr"
+  },
+  {
+   "banco": "falabella",
+   "card": "falabella-deb",
+   "chains": [
+    "tottus"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pct": 40,
+   "tope": 0,
+   "min": 0,
+   "hasta": "",
+   "fuente": "https://www.bancofalabella.cl/descuentos/detalle/black-tottus-lacteos",
+   "texto": "Cerrar · Lo más buscado · Elite - Beneficios Regiones - Beneficios Restaurantes Antojos Mercado Viajes · Black Tottus Lacteo · Tottus.cl · Hasta · 40% · descuento · Todos los días · Disfruta de tu beneficio en Tottus.cl",
+   "detectado": "2026-11-30",
+   "auto": true,
+   "id": "b4bba717f4-falabella-deb"
+  },
+  {
+   "banco": "falabella",
+   "card": "cmr",
+   "chains": [
+    "tottus"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pct": 40,
+   "tope": 0,
+   "min": 0,
+   "hasta": "",
+   "fuente": "https://www.bancofalabella.cl/descuentos/detalle/black-tottus-lacteos",
+   "texto": "Cerrar · Lo más buscado · Elite - Beneficios Regiones - Beneficios Restaurantes Antojos Mercado Viajes · Black Tottus Lacteo · Tottus.cl · Hasta · 40% · descuento · Todos los días · Disfruta de tu beneficio en Tottus.cl",
+   "detectado": "2026-11-30",
+   "auto": true,
+   "id": "b4bba717f4-cmr"
   }
  ]
 }
