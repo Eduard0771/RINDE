@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19T15:37:40.251Z",
+ "fecha": "2026-12-20T15:44:52.365Z",
  "prueba": false,
  "cadenas": {
   "jumbo": {
@@ -50,14 +50,14 @@
      "largo": 649206,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs1ssnp\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/0r9d21xetwrh7.js?d",
      "pistas": [
-      "https://www.jumbo.cl/api/io/_v/api/intelligent-search/product_search\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/busqueda?ft={search_term_string}\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20JUMBO.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
       "https://api.whatsapp.com/send/?phone=56941540961\\",
       "https://be-reg-groceries-bff-jumbo.*\\",
-      "/.well-known/ai-plugin.json\\",
+      "https://www.jumbo.cl/api/io/_v/api/intelligent-search/product_search\\",
       "https://www.jumbo.cl/busca?fq=H%3A9255\\",
       "/experiencias-jumbo/productos-importados\\",
       "/experiencias-jumbo/productos-importados/productos-alemanes\\",
@@ -85,7 +85,7 @@
       "Leche Colun Entera 1 L · $990",
       "Leche Loncoleche Entera 1 L · $825",
       "Leche en Polvo Nido Entera 1350 g · $13450",
-      "Leche Cuisine & Co Entera 1 L · $1000"
+      "Leche Sin Lactosa Colun Entera 1 L · $1250"
      ],
      "ejemplo": {
       "name": "Leche Colun Entera 1 L",
@@ -345,17 +345,17 @@
    ],
    "sin": [
     "leche-choc (76 resultados)",
-    "yog-fru (51 resultados)",
+    "yog-fru (48 resultados)",
     "yog-gri (56 resultados)",
     "yog-pro (68 resultados)",
     "quesillo (52 resultados)",
     "queso-crema (56 resultados)",
-    "huevos1 (52 resultados)",
+    "huevos1 (55 resultados)",
     "coca-zero (51 resultados)",
     "fanta-zero (24 resultados)",
-    "nectar-light (63 resultados)",
+    "nectar-light (60 resultados)",
     "zuko (36 resultados)",
-    "agua2 (68 resultados)",
+    "agua2 (71 resultados)",
     "te1 (96 resultados)",
     "cafe2 (72 resultados)",
     "chocapic (36 resultados)",
@@ -363,15 +363,15 @@
     "avena (56 resultados)",
     "granola (68 resultados)",
     "merm (52 resultados)",
-    "merm-sa (59 resultados)",
+    "merm-sa (56 resultados)",
     "pan2 (51 resultados)",
     "pan-int (59 resultados)",
-    "aceite2 (62 resultados)",
+    "aceite2 (59 resultados)",
     "oliva (60 resultados)",
     "azucar (56 resultados)",
-    "stevia (67 resultados)",
+    "stevia (64 resultados)",
     "sal (56 resultados)",
-    "atun1 (56 resultados)",
+    "atun1 (59 resultados)",
     "atun2 (44 resultados)",
     "mayo-l (48 resultados)",
     "manzana (36 resultados)",
@@ -383,7 +383,7 @@
     "triton (24 resultados)",
     "arroz-gall (66 resultados)",
     "ramitas (32 resultados)",
-    "mani (51 resultados)",
+    "mani (54 resultados)",
     "sahne (40 resultados)",
     "barra (76 resultados)",
     "cloro (40 resultados)",
@@ -394,7 +394,7 @@
     "panal1 (12 resultados)",
     "leche-svelty (48 resultados)",
     "leche-polvo2 (56 resultados)",
-    "leche-almendra (56 resultados)",
+    "leche-almendra (59 resultados)",
     "leche-evap (52 resultados)",
     "yog-nat (36 resultados)",
     "yog-pack (72 resultados)",
@@ -407,7 +407,7 @@
    ],
    "fuente": "web",
    "buscados": 344,
-   "conPrecio": 145,
+   "conPrecio": 144,
    "estado": "ok"
   },
   "santaisabel": {
@@ -422,8 +422,8 @@
      "largo": 554683,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs29xj1\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/0r9d21xetwrh",
      "pistas": [
-      "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
       "/.well-known/ai-plugin.json\\",
+      "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
@@ -459,8 +459,8 @@
      "largo": 554962,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs29xj1\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/0r9d21xetwrh",
      "pistas": [
-      "/.well-known/ai-plugin.json\\",
       "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
@@ -512,6 +512,12 @@
     }
    ],
    "muestras": [
+    {
+     "id": "leche-colun",
+     "rinde": "Colun · Leche Entera · 1 L",
+     "tienda": "Leche Colun Entera 1 L",
+     "precio": 1080
+    },
     {
      "id": "leche-soprole",
      "rinde": "Soprole · Leche Entera · 1 L",
@@ -645,12 +651,6 @@
      "precio": 2990
     },
     {
-     "id": "salsa1",
-     "rinde": "Pomarola · Salsa de Tomate Italiana · 200 g",
-     "tienda": "Salsa de Tomate Pomarola Italiana 200 g",
-     "precio": 623
-    },
-    {
      "id": "mayo",
      "rinde": "Hellmann's · Mayonesa · 372 g",
      "tienda": "Mayonesa Hellmann's Regular Doypack 372 g",
@@ -659,8 +659,8 @@
     {
      "id": "platano",
      "rinde": "Granel · Plátano · 1 kg",
-     "tienda": "Plátano Barraganette Granel",
-     "precio": 995
+     "tienda": "Nectarín Plátano Granel",
+     "precio": 1495
     },
     {
      "id": "tomate",
@@ -705,12 +705,6 @@
      "precio": 6390
     },
     {
-     "id": "soda",
-     "rinde": "McKay · Galletas de Soda · 180 g",
-     "tienda": "Galletas McKay Soda Clásica 180 g",
-     "precio": 1250
-    },
-    {
      "id": "papas",
      "rinde": "Lay's · Papas Fritas Corte Americano · 180 g",
      "tienda": "Papas Fritas Lay's Corte Americano 180 g",
@@ -747,14 +741,19 @@
      "precio": 8490
     },
     {
-     "id": "deter2",
-     "rinde": "Popeye · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Popeye Bebé Hipoalergénico 3 L",
-     "precio": 16590
+     "id": "lavaloza",
+     "rinde": "Quix · Lavaloza Limón · 750 ml",
+     "tienda": "Lavaloza Líquido Quix Limón Botella 750 ml",
+     "precio": 3050
+    },
+    {
+     "id": "pasta",
+     "rinde": "Colgate · Pasta Dental Total · 90 g",
+     "tienda": "Pasta Dental Colgate Total Interdental 90 g",
+     "precio": 4290
     }
    ],
    "sin": [
-    "leche-colun (0 resultados)",
     "leche-choc (64 resultados)",
     "yog-fru (36 resultados)",
     "yog-gri (8 resultados)",
@@ -771,7 +770,7 @@
     "zuko (20 resultados)",
     "agua2 (24 resultados)",
     "te1 (60 resultados)",
-    "cafe2 (28 resultados)",
+    "cafe2 (24 resultados)",
     "chocapic (28 resultados)",
     "fitness (20 resultados)",
     "avena (36 resultados)",
@@ -788,21 +787,24 @@
     "atun1 (28 resultados)",
     "atun2 (20 resultados)",
     "porotos (24 resultados)",
+    "salsa1 (0 resultados)",
     "salsa2 (32 resultados)",
     "mayo-l (28 resultados)",
     "manzana (32 resultados)",
-    "pollo1 (40 resultados)",
-    "pollo2 (36 resultados)",
+    "pollo1 (32 resultados)",
+    "pollo2 (28 resultados)",
     "vienesas (36 resultados)",
     "vienesas-pavo (0 resultados)",
     "jamon (28 resultados)",
-    "triton (20 resultados)",
+    "triton (16 resultados)",
+    "soda (32 resultados)",
     "arroz-gall (36 resultados)",
     "ramitas (28 resultados)",
     "mani (32 resultados)",
     "sahne (12 resultados)",
     "barra (20 resultados)",
-    "cloro (56 resultados)",
+    "deter2 (12 resultados)",
+    "cloro (52 resultados)",
     "shampoo (40 resultados)",
     "desodorante (72 resultados)",
     "jabon (32 resultados)",
@@ -811,13 +813,11 @@
     "panal2 (12 resultados)",
     "leche-svelty (40 resultados)",
     "leche-polvo2 (32 resultados)",
-    "leche-almendra (36 resultados)",
-    "leche-evap (24 resultados)",
-    "yog-nat (32 resultados)"
+    "leche-almendra (36 resultados)"
    ],
    "fuente": "web",
    "buscados": 344,
-   "conPrecio": 126,
+   "conPrecio": 122,
    "estado": "ok"
   },
   "lider": {
@@ -830,9 +830,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=3b6b7680-fbc0-11f1-b84a-e4ed6ae2dd03\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"3b6b7680-fbc0-11f1-b84a-e4ed6ae2dd03\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=05fd05b5-fc8b-11f1-9252-c97f094fe80a\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"05fd05b5-fc8b-11f1-9252-c97f094fe80a\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=3b6b7680-fbc0-11f1-b84a-e4ed6ae2dd03\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"3b6b7680-fbc0-11f1-b84a-e4ed6ae2dd03\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=3b6b7680-fb"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=05fd05b5-fc8b-11f1-9252-c97f094fe80a\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"05fd05b5-fc8b-11f1-9252-c97f094fe80a\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=05fd05b5-fc"
     },
     {
      "tipo": "web",
@@ -842,9 +842,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=3c378bc9-fbc0-11f1-9c28-c24455421fbd\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"3c378bc9-fbc0-11f1-9c28-c24455421fbd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=06b19397-fc8b-11f1-9479-9b3714535ac5\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"06b19397-fc8b-11f1-9479-9b3714535ac5\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=3c378bc9-fbc0-11f1-9c28-c24455421fbd\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"3c378bc9-fbc0-11f1-9c28-c24455421fbd\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=3c378bc9-fb"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=06b19397-fc8b-11f1-9479-9b3714535ac5\\u0026vid=\\u0026g=a\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"06b19397-fc8b-11f1-9479-9b3714535ac5\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=06b19397-fc"
     },
     {
      "tipo": "web",
@@ -865,8 +865,8 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Access Denied",
-     "largo": 424,
-     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;bff&#45;unimarc&#45;ecommerce&#46;unimarc&#46;cl&#47;catalog&#47;product&#47;search\" on this server.<P> Reference&#32;&#35;18&#46;686c3817&#46;1797693847&#46;68ddf",
+     "largo": 422,
+     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;bff&#45;unimarc&#45;ecommerce&#46;unimarc&#46;cl&#47;catalog&#47;product&#47;search\" on this server.<P> Reference&#32;&#35;18&#46;35643017&#46;1797780945&#46;d094c",
      "pistas": []
     },
     {
@@ -876,8 +876,8 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Access Denied",
-     "largo": 431,
-     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;unimarc&#46;cl&#47;api&#47;catalog&#95;system&#47;pub&#47;products&#47;search&#63;\" on this server.<P> Reference&#32;&#35;18&#46;626c3817&#46;1797693848&#4",
+     "largo": 429,
+     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;unimarc&#46;cl&#47;api&#47;catalog&#95;system&#47;pub&#47;products&#47;search&#63;\" on this server.<P> Reference&#32;&#35;18&#46;c8403617&#46;1797780946&#4",
      "pistas": []
     },
     {
@@ -887,7 +887,7 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Access Denied",
-     "largo": 457,
+     "largo": 455,
      "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;unimarc&#46;cl&#47;api&#47;io&#47;&#95;v&#47;api&#47;intelligent&#45;search&#47;product&#95;search&#47;&#63;\" on this server.<P> Reference&#32;&#35;18&#46;",
      "pistas": []
     },
@@ -898,8 +898,8 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Access Denied",
-     "largo": 379,
-     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;unimarc&#46;cl&#47;search&#63;\" on this server.<P> Reference&#32;&#35;18&#46;626c3817&#46;1797693850&#46;545e0165 <P>https&#58;&#47;&#47;errors&#46;edgesui",
+     "largo": 377,
+     "inicio": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;unimarc&#46;cl&#47;search&#63;\" on this server.<P> Reference&#32;&#35;18&#46;c8403617&#46;1797780948&#46;e21e902 <P>https&#58;&#47;&#47;errors&#46;edgesuit",
      "pistas": []
     }
    ],
@@ -912,336 +912,29 @@
     {
      "tipo": "web",
      "url": "https://www.tottus.cl/tottus-cl/buscar?Ntt=leche%20entera",
-     "status": 200,
-     "productos": 49,
-     "ejemplos": [
-      "Leche Entera Natural Soprole 1 lt · $1090",
-      "Leche Descremada Zerolacto Soprole 1 L · $1390",
-      "Leche Entera Natural · $1000",
-      "Leche Entera Natural Colun 1 L · $1000"
-     ],
-     "ejemplo": {
-      "name": "Leche Entera Natural Soprole 1 lt",
-      "brand": "SOPROLE",
-      "v": 1090,
-      "l": 1350,
-      "card": {},
-      "ean": null,
-      "img": "https://media.tottus.cl/tottusCL/04016012_1/public",
-      "url": "https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt",
-      "extra": "",
-      "agotado": false
-     }
+     "status": 403,
+     "productos": 0,
+     "ejemplos": [],
+     "titulo": "Just a moment...",
+     "largo": 5585,
+     "inicio": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+     "pistas": []
+    },
+    {
+     "tipo": "web",
+     "url": "https://www.tottus.cl/buscar?Ntt=leche%20entera",
+     "status": 526,
+     "productos": 0,
+     "ejemplos": [],
+     "titulo": "",
+     "largo": 1102,
+     "inicio": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-526/\",\"title\":\"Error 526: Invalid SSL certificate\",\"status\":526,\"detail\":\"The TLS certificate presented by the origin web server failed validation. The certificate is expired, self-signed",
+     "pistas": []
     }
    ],
-   "muestras": [
-    {
-     "id": "leche-colun",
-     "rinde": "Colun · Leche Entera · 1 L",
-     "tienda": "Leche Entera Natural Colun 1 L",
-     "precio": 1000
-    },
-    {
-     "id": "leche-soprole",
-     "rinde": "Soprole · Leche Entera · 1 L",
-     "tienda": "Leche Entera Natural Soprole 1 lt",
-     "precio": 1090
-    },
-    {
-     "id": "mantequilla",
-     "rinde": "Colun · Mantequilla con Sal · 250 g",
-     "tienda": "Mantequilla con Sal Colun 250 g",
-     "precio": 2890
-    },
-    {
-     "id": "huevos2",
-     "rinde": "Yemita · Huevos Blancos Extra · 12 un",
-     "tienda": "Huevos Blanco Extra Grande Yemita 12 Un",
-     "precio": 308
-    },
-    {
-     "id": "coca",
-     "rinde": "Coca-Cola · Coca-Cola Original · 1,5 L",
-     "tienda": "Bebida Coca Cola Original Desechable 1.5 L",
-     "precio": 1500
-    },
-    {
-     "id": "nectar",
-     "rinde": "Watt's · Néctar Durazno · 1,5 L",
-     "tienda": "Néctar de Durazno Watts 1.5 L",
-     "precio": 1300
-    },
-    {
-     "id": "te2",
-     "rinde": "Lipton · Té Negro · 100 bolsitas",
-     "tienda": "Té Negro Yellow Label Lipton 100 Un",
-     "precio": 66
-    },
-    {
-     "id": "cafe",
-     "rinde": "Nescafé · Café Instantáneo Tradición · 170 g",
-     "tienda": "Café Instantáneo Nescafe Tradición Tarro 170 g",
-     "precio": 8190
-    },
-    {
-     "id": "manjar1",
-     "rinde": "Colun · Manjar · 400 g",
-     "tienda": "Manjar Doypack Colun 400 g",
-     "precio": 2550
-    },
-    {
-     "id": "manjar2",
-     "rinde": "Nestlé · Manjar · 400 g",
-     "tienda": "Manjar Doypack Nestle 400 g",
-     "precio": 2750
-    },
-    {
-     "id": "fideos",
-     "rinde": "Carozzi · Spaghetti N°5 · 400 g",
-     "tienda": "Pasta Spaghetti N°5 Carozzi 400 g",
-     "precio": 790
-    },
-    {
-     "id": "fideos2",
-     "rinde": "Lucchetti · Spaghetti N°5 · 400 g",
-     "tienda": "Pasta Spaghetti N°5 Lucchetti 400 g",
-     "precio": 790
-    },
-    {
-     "id": "fideos-int",
-     "rinde": "Carozzi · Spaghetti Integral · 400 g",
-     "tienda": "Fideo Spaghetti Integral N°5 Carozzi 400 g",
-     "precio": 1120
-    },
-    {
-     "id": "aceite",
-     "rinde": "Belmont · Aceite Vegetal · 1 L",
-     "tienda": "Aceite Vegetal con Canola Belmont 1 L",
-     "precio": 2990
-    },
-    {
-     "id": "oliva",
-     "rinde": "Talliani · Aceite de Oliva Extra Virgen · 500 ml",
-     "tienda": "Aceite de Oliva Extra Virgen Talliani 500 ml",
-     "precio": 11150
-    },
-    {
-     "id": "azucar",
-     "rinde": "Iansa · Azúcar Granulada · 1 kg",
-     "tienda": "Azúcar Blanca Granulada Iansa 1 Kg",
-     "precio": 1490
-    },
-    {
-     "id": "harina",
-     "rinde": "Selecta · Harina Sin Polvos de Hornear · 1 kg",
-     "tienda": "Harina sin Polvo de Hornear Selecta 1 Kg",
-     "precio": 1290
-    },
-    {
-     "id": "lentejas",
-     "rinde": "Banquete · Lentejas · 1 kg",
-     "tienda": "Lentejas 6 mm Banquete 1 Kg",
-     "precio": 4250
-    },
-    {
-     "id": "mayo",
-     "rinde": "Hellmann's · Mayonesa · 372 g",
-     "tienda": "Mayonesa Hellmanns Supreme Artesana Frasco 380 g",
-     "precio": 4190
-    },
-    {
-     "id": "platano",
-     "rinde": "Granel · Plátano · 1 kg",
-     "tienda": "Yoghurt Batido Yoghito Sabor Plátano",
-     "precio": 290
-    },
-    {
-     "id": "tomate",
-     "rinde": "Granel · Tomate · 1 kg",
-     "tienda": "Crema De Tomates",
-     "precio": 72
-    },
-    {
-     "id": "papa",
-     "rinde": "Granel · Papa en Malla · 2 kg",
-     "tienda": "Papa en Malla 2 Kg",
-     "precio": 1975
-    },
-    {
-     "id": "palta",
-     "rinde": "Granel · Palta Hass · 1 kg",
-     "tienda": "Palta Hass en Malla 1 Kg",
-     "precio": 3590
-    },
-    {
-     "id": "lechuga",
-     "rinde": "Granel · Lechuga Escarola · 1 un",
-     "tienda": "Lechuga Escarola",
-     "precio": 1090
-    },
-    {
-     "id": "cebolla",
-     "rinde": "Granel · Cebolla · 1 kg",
-     "tienda": "Mermelada de Cebolla",
-     "precio": 1090
-    },
-    {
-     "id": "limon",
-     "rinde": "Granel · Limón · 1 kg",
-     "tienda": "Hierba jengibre limon",
-     "precio": 76
-    },
-    {
-     "id": "soda",
-     "rinde": "McKay · Galletas de Soda · 180 g",
-     "tienda": "Galleta Soda Clásica Mckay 180 g",
-     "precio": 1210
-    },
-    {
-     "id": "papas",
-     "rinde": "Lay's · Papas Fritas Corte Americano · 180 g",
-     "tienda": "Papas Fritas Corte Americano Lays 180 g",
-     "precio": 2090
-    },
-    {
-     "id": "deter1",
-     "rinde": "Omo · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Ultra Power Recarga Omo 3 lt",
-     "precio": 2997
-    },
-    {
-     "id": "deter2",
-     "rinde": "Popeye · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Ecofriendly Botella Popeye 3 lt",
-     "precio": 4297
-    },
-    {
-     "id": "lavaloza",
-     "rinde": "Quix · Lavaloza Limón · 750 ml",
-     "tienda": "Lavaloza Líquido Limón Botella Quix 750 ml",
-     "precio": 3090
-    },
-    {
-     "id": "pasta",
-     "rinde": "Colgate · Pasta Dental Total · 90 g",
-     "tienda": "Pasta Dental Colgate Total Antisarro con Flúor 90 gr",
-     "precio": 3790
-    },
-    {
-     "id": "desodorante",
-     "rinde": "Rexona · Desodorante Aerosol · 150 ml",
-     "tienda": "Desodorante Aerosol Hombre Rexona 150 ml",
-     "precio": 2593
-    },
-    {
-     "id": "panal1",
-     "rinde": "Babysec · Pañales Talla G · 48 un",
-     "tienda": "Pañales Desechables Babysec Super Premium Pants Talla XXG 48 Un",
-     "precio": 441
-    },
-    {
-     "id": "panal2",
-     "rinde": "Huggies · Pañales Talla G · 48 un",
-     "tienda": "Pañales Desechables Huggies Dermacare Etapa 3 Talla G 48 Un",
-     "precio": 339
-    },
-    {
-     "id": "leche-polvo",
-     "rinde": "Nido · Leche en Polvo Entera · 800 g",
-     "tienda": "Leche en Polvo Entera Nido 800 gr",
-     "precio": 8190
-    },
-    {
-     "id": "leche-avena",
-     "rinde": "Not Milk · Bebida de Avena · 1 L",
-     "tienda": "Bebida Vegetal Simple Avena NotMilk 1 lt",
-     "precio": 2590
-    },
-    {
-     "id": "leche-cond",
-     "rinde": "Nestlé · Leche Condensada · 397 g",
-     "tienda": "Leche Condensada Nestle Azucarada Lata 397 g",
-     "precio": 2050
-    },
-    {
-     "id": "crema2",
-     "rinde": "Nestlé · Crema de Leche · 157 g",
-     "tienda": "Crema de Leche Nestle Lata 157 g",
-     "precio": 1290
-    },
-    {
-     "id": "leche-cult",
-     "rinde": "Soprole · Leche Cultivada Frutilla · 1 L",
-     "tienda": "Leche Cultivada Sabor Frutilla Soprole 1 lt",
-     "precio": 2290
-    }
-   ],
-   "sin": [
-    "leche-lonco (54 resultados)",
-    "leche-sl (56 resultados)",
-    "leche-desc (54 resultados)",
-    "leche-choc (54 resultados)",
-    "yog-fru (55 resultados)",
-    "yog-gri (53 resultados)",
-    "yog-pro (54 resultados)",
-    "queso-gauda (55 resultados)",
-    "quesillo (56 resultados)",
-    "queso-crema (55 resultados)",
-    "huevos1 (56 resultados)",
-    "coca-zero (55 resultados)",
-    "fanta (55 resultados)",
-    "fanta-zero (55 resultados)",
-    "nectar-light (53 resultados)",
-    "zuko (56 resultados)",
-    "agua (53 resultados)",
-    "agua2 (48 resultados)",
-    "te1 (56 resultados)",
-    "cafe2 (49 resultados)",
-    "chocapic (56 resultados)",
-    "fitness (56 resultados)",
-    "avena (55 resultados)",
-    "granola (55 resultados)",
-    "merm (56 resultados)",
-    "merm-sa (56 resultados)",
-    "pan (48 resultados)",
-    "pan2 (56 resultados)",
-    "pan-int (56 resultados)",
-    "arroz (56 resultados)",
-    "arroz2 (56 resultados)",
-    "arroz-int (56 resultados)",
-    "aceite2 (56 resultados)",
-    "stevia (52 resultados)",
-    "sal (55 resultados)",
-    "atun1 (54 resultados)",
-    "atun2 (55 resultados)",
-    "porotos (55 resultados)",
-    "salsa1 (55 resultados)",
-    "salsa2 (55 resultados)",
-    "mayo-l (52 resultados)",
-    "manzana (48 resultados)",
-    "pollo1 (55 resultados)",
-    "pollo2 (53 resultados)",
-    "molida (48 resultados)",
-    "vienesas (56 resultados)",
-    "vienesas-pavo (48 resultados)",
-    "jamon (56 resultados)",
-    "triton (56 resultados)",
-    "arroz-gall (56 resultados)",
-    "ramitas (52 resultados)",
-    "mani (56 resultados)",
-    "sahne (52 resultados)",
-    "super8 (52 resultados)",
-    "barra (53 resultados)",
-    "papel (55 resultados)",
-    "papel2 (56 resultados)",
-    "toalla (54 resultados)",
-    "cloro (56 resultados)",
-    "shampoo (56 resultados)"
-   ],
-   "fuente": "web",
-   "buscados": 344,
-   "conPrecio": 112,
-   "estado": "ok"
+   "muestras": [],
+   "sin": [],
+   "estado": "sin acceso (ninguna fuente respondió con productos)"
   },
   "acuenta": {
    "pruebas": [
@@ -1271,7 +964,7 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Supermercado SuperBodega aCuenta | Precios Baratos Siempre",
-     "largo": 613365,
+     "largo": 613364,
      "inicio": "<!DOCTYPE html><html translate=\"no\" lang=\"es\" class=\"__variable_dd1b8f\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Suppo",
      "pistas": [
       "/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Support%2FProduction%2Flogo_web_otros%2Bfondos_sba.png&amp;w=384&amp;q=75",
@@ -1586,7 +1279,7 @@
     "parches (12 resultados)",
     "gasa (0 resultados)",
     "preservativos (2 resultados)",
-    "protector2 (8 resultados)"
+    "protector2 (2 resultados)"
    ],
    "fuente": "cruzverde-api",
    "buscados": 99,
