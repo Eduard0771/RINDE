@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26T16:22:10.434Z",
+ "fecha": "2026-12-27T17:08:56.581Z",
  "prueba": false,
  "cadenas": {
   "jumbo": {
@@ -14,13 +14,13 @@
      "largo": 649122,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs1ssnp\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/0r9d21xetwrh7.js?d",
      "pistas": [
-      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/busqueda?ft={search_term_string}\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20JUMBO.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
       "https://api.whatsapp.com/send/?phone=56941540961\\",
       "https://be-reg-groceries-bff-jumbo.*\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.jumbo.cl/api/catalog_system/pub/products/search\\",
       "https://www.jumbo.cl/busca?fq=H%3A9255\\",
       "/experiencias-jumbo/productos-importados\\",
@@ -43,49 +43,24 @@
     {
      "tipo": "vtex-is",
      "url": "https://www.jumbo.cl/api/io/_v/api/intelligent-search/product_search/?query=leche%20entera&count=30&page=1&locale=es-CL",
-     "status": 404,
+     "status": 502,
      "productos": 0,
      "ejemplos": [],
-     "titulo": "Jumbo.cl | Supermercado de Chile",
-     "largo": 649214,
-     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs1ssnp\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.jumbo.cl/_next/static/chunks/0r9d21xetwrh7.js?d",
-     "pistas": [
-      "https://www.jumbo.cl/busqueda?ft={search_term_string}\\",
-      "/.well-known/ai-plugin.json\\",
-      "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20JUMBO.cl\\",
-      "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20avance\\",
-      "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=jumbo_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
-      "https://api.whatsapp.com/send/?phone=56941540961\\",
-      "https://be-reg-groceries-bff-jumbo.*\\",
-      "https://www.jumbo.cl/api/io/_v/api/intelligent-search/product_search\\",
-      "https://www.jumbo.cl/busca?fq=H%3A9255\\",
-      "/experiencias-jumbo/productos-importados\\",
-      "/experiencias-jumbo/productos-importados/productos-alemanes\\",
-      "/experiencias-jumbo/productos-importados/productos-espanoles\\",
-      "/experiencias-jumbo/productos-importados/productos-americanos\\",
-      "/experiencias-jumbo/productos-importados/productos-asiaticos\\",
-      "/experiencias-jumbo/productos-importados/productos-italianos\\",
-      "/nuestros-productores\\",
-      "/limpieza/pisos-y-muebles/limpia-alfombras-y-tapices\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar/shampoo\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar/acondicionadores\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar/tratamiento-capilar\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar/coloracion-y-tintura-de-pelo\\",
-      "/belleza-y-cuidado-personal/cuidado-capilar/fijadores-lacas-y-ceras\\",
-      "/hogar-electro-y-libreria/libreria-y-escolares/lapices-plumones-y-destacadores\\"
-     ]
+     "titulo": "502 Bad Gateway",
+     "largo": 524,
+     "inicio": "<html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome fr",
+     "pistas": []
     },
     {
      "tipo": "web",
      "url": "https://www.jumbo.cl/busqueda?ft=leche%20entera",
      "status": 200,
-     "productos": 163,
+     "productos": 160,
      "ejemplos": [
       "Leche Colun Entera 1 L · $1190",
       "Leche Loncoleche Entera 1 L · $825",
       "Leche en Polvo Nido Entera 1350 g · $13450",
-      "Leche Soprole Entera Natural 1 L · $1090"
+      "Leche Cuisine & Co Entera 1 L · $1000"
      ],
      "ejemplo": {
       "name": "Leche Colun Entera 1 L",
@@ -344,19 +319,19 @@
     }
    ],
    "sin": [
-    "leche-choc (82 resultados)",
-    "yog-fru (51 resultados)",
-    "yog-gri (55 resultados)",
-    "yog-pro (71 resultados)",
+    "leche-choc (76 resultados)",
+    "yog-fru (48 resultados)",
+    "yog-gri (58 resultados)",
+    "yog-pro (68 resultados)",
     "quesillo (56 resultados)",
     "queso-crema (56 resultados)",
     "huevos1 (55 resultados)",
     "coca-zero (40 resultados)",
     "fanta-zero (24 resultados)",
-    "nectar-light (62 resultados)",
+    "nectar-light (56 resultados)",
     "zuko (40 resultados)",
-    "agua2 (70 resultados)",
-    "te1 (99 resultados)",
+    "agua2 (67 resultados)",
+    "te1 (96 resultados)",
     "cafe2 (56 resultados)",
     "chocapic (36 resultados)",
     "fitness (56 resultados)",
@@ -394,16 +369,16 @@
     "panal1 (12 resultados)",
     "leche-svelty (44 resultados)",
     "leche-polvo2 (59 resultados)",
-    "leche-almendra (55 resultados)",
+    "leche-almendra (52 resultados)",
     "leche-evap (48 resultados)",
     "yog-nat (36 resultados)",
-    "yog-pack (75 resultados)",
-    "postre-leche (59 resultados)",
+    "yog-pack (72 resultados)",
+    "postre-leche (56 resultados)",
     "flan (44 resultados)",
     "queso-chanco (68 resultados)",
     "queso-fresco (52 resultados)",
     "queso-crema2 (60 resultados)",
-    "margarina (55 resultados)"
+    "margarina (52 resultados)"
    ],
    "fuente": "web",
    "buscados": 344,
@@ -419,11 +394,11 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "SantaIsabel.cl | Supermercado de Chile",
-     "largo": 554855,
+     "largo": 554683,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs29xj1\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/0r9d21xetwrh",
      "pistas": [
-      "/.well-known/ai-plugin.json\\",
       "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
@@ -459,8 +434,8 @@
      "largo": 554962,
      "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs29xj1\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/0r9d21xetwrh",
      "pistas": [
-      "/.well-known/ai-plugin.json\\",
       "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
       "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
       "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
       "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
@@ -489,336 +464,55 @@
     {
      "tipo": "web",
      "url": "https://www.santaisabel.cl/busqueda?ft=leche%20entera",
-     "status": 200,
-     "productos": 144,
-     "ejemplos": [
-      "Leche Loncoleche Entera 1 L · $990",
-      "Leche Cuisine & Co Entera 1 L · $990",
-      "Leche Colun Entera 1 L · $1080",
-      "Leche Soprole Entera Natural 1 L · $1090"
-     ],
-     "ejemplo": {
-      "name": "Leche Loncoleche Entera 1 L",
-      "brand": "Loncoleche",
-      "v": 990,
-      "l": null,
-      "card": {},
-      "ean": null,
-      "img": "https://santaisabel.vteximg.com.br/arquivos/ids/526371-250-250/Leche-Loncoleche-Entera-1-L.jpg?v=638906470871330000",
-      "url": "https://www.santaisabel.cl/leche-entera-loncoleche-1-l-1820071/p",
-      "extra": "",
-      "agotado": false
-     }
+     "status": 502,
+     "productos": 0,
+     "ejemplos": [],
+     "titulo": "502 Bad Gateway",
+     "largo": 524,
+     "inicio": "<html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome fr",
+     "pistas": []
+    },
+    {
+     "tipo": "web",
+     "url": "https://www.santaisabel.cl/search?q=leche%20entera",
+     "status": 404,
+     "productos": 0,
+     "ejemplos": [],
+     "titulo": "SantaIsabel.cl | Supermercado de Chile",
+     "largo": 554487,
+     "inicio": "<!DOCTYPE html><html data-dpl-id=\"bmxs29xj1\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"https://assets.santaisabel.cl/_next/static/chunks/0r9d21xetwrh",
+     "pistas": [
+      "https://www.santaisabel.cl/busqueda?ft={search_term_string}\\",
+      "/.well-known/ai-plugin.json\\",
+      "https://www.puntoscencosud.cl/puntos/catalogo?utm_source=Catalogo%20Online\\u0026utm_medium=referral\\u0026utm_campaign=UDN%20Santa%20Isabel.cl\\",
+      "https://www.tarjetacencosud.cl/publico/producto/avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20avance\\",
+      "https://www.tarjetacencosud.cl/publico/producto/super-avance/landing/simulador?utm_medium=header%20tarjeta\\u0026utm_source=sisa_cl\\u0026utm_campaign=simula%20tu%20super%20avance\\",
+      "https://api.whatsapp.com/send/?phone=56950131501\\",
+      "https://www.santaisabel.cl/search\\",
+      "/busca?fq=H%3A7530\\",
+      "/busca?fq=H%3A9370\\",
+      "/limpieza/pisos-y-muebles/limpia-alfombras-y-tapices\\",
+      "/busca?fq=H%3A11554\\",
+      "/productos-importados\\",
+      "/productos-importados/productos-alemanes\\",
+      "/productos-importados/productos-espanoles\\",
+      "/productos-importados/productos-americanos\\",
+      "/productos-importados/productos-asiaticos\\",
+      "/productos-importados/productos-italianos\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar/shampoo\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar/acondicionadores\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar/tratamiento-capilar\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar/fijadores-lacas-y-ceras\\",
+      "/cuidado-personal-y-bebe/cuidado-capilar/coloracion-tintura-de-pelo\\",
+      "/busca?fq=H%3A9373\\",
+      "/busca?fq=H%3A1420\\u0026nombre_promo=MENU-productos-cuisine-03012023\\"
+     ]
     }
    ],
-   "muestras": [
-    {
-     "id": "leche-colun",
-     "rinde": "Colun · Leche Entera · 1 L",
-     "tienda": "Leche Colun Entera 1 L",
-     "precio": 1080
-    },
-    {
-     "id": "leche-soprole",
-     "rinde": "Soprole · Leche Entera · 1 L",
-     "tienda": "Leche Soprole Entera Natural 1 L",
-     "precio": 1090
-    },
-    {
-     "id": "leche-lonco",
-     "rinde": "Loncoleche · Leche Entera · 1 L",
-     "tienda": "Leche Loncoleche Entera 1 L",
-     "precio": 990
-    },
-    {
-     "id": "leche-sl",
-     "rinde": "Colun · Leche Semidescremada Sin Lactosa · 1 L",
-     "tienda": "Leche Sin Lactosa Colun Semidescremada 1 L",
-     "precio": 1300
-    },
-    {
-     "id": "leche-desc",
-     "rinde": "Loncoleche · Leche Descremada · 1 L",
-     "tienda": "Leche Loncoleche Descremada 1 L",
-     "precio": 990
-    },
-    {
-     "id": "queso-gauda",
-     "rinde": "Colun · Queso Gauda Laminado · 250 g",
-     "tienda": "Queso Gauda Ranco Colun Laminado 250 g",
-     "precio": 3190
-    },
-    {
-     "id": "mantequilla",
-     "rinde": "Colun · Mantequilla con Sal · 250 g",
-     "tienda": "Mantequilla Colun con Sal 250 g",
-     "precio": 2850
-    },
-    {
-     "id": "nectar",
-     "rinde": "Watt's · Néctar Durazno · 1,5 L",
-     "tienda": "Néctar Watt's Durazno 0% Azúcar Añadida 1.5 L",
-     "precio": 1575
-    },
-    {
-     "id": "agua",
-     "rinde": "Cachantun · Agua Mineral Sin Gas · 1,6 L",
-     "tienda": "Agua Mineral Cachantun Sin Gas 1.6 L",
-     "precio": 845
-    },
-    {
-     "id": "te2",
-     "rinde": "Lipton · Té Negro · 100 bolsitas",
-     "tienda": "Té Negro Lipton Yellow Label 100 un.",
-     "precio": 6990
-    },
-    {
-     "id": "cafe",
-     "rinde": "Nescafé · Café Instantáneo Tradición · 170 g",
-     "tienda": "Café Instantáneo Nescafé Tradición Tarro 170 g",
-     "precio": 8150
-    },
-    {
-     "id": "manjar1",
-     "rinde": "Colun · Manjar · 400 g",
-     "tienda": "Manjar Colun 400 g",
-     "precio": 2000
-    },
-    {
-     "id": "manjar2",
-     "rinde": "Nestlé · Manjar · 400 g",
-     "tienda": "Manjar Tradicional Nestlé Doypack 400 g",
-     "precio": 2950
-    },
-    {
-     "id": "arroz",
-     "rinde": "Tucapel · Arroz Grado 1 · 1 kg",
-     "tienda": "Arroz Grado 1 Tucapel Grano Largo Delgado 1 kg",
-     "precio": 1590
-    },
-    {
-     "id": "arroz2",
-     "rinde": "Miraflores · Arroz Grado 1 · 1 kg",
-     "tienda": "Arroz Grado 2 Miraflores Grano Largo y Laminado 1 kg",
-     "precio": 2280
-    },
-    {
-     "id": "arroz-int",
-     "rinde": "Tucapel · Arroz Integral · 1 kg",
-     "tienda": "Arroz Grado 1 Tucapel Integral 1 kg",
-     "precio": 2890
-    },
-    {
-     "id": "fideos",
-     "rinde": "Carozzi · Spaghetti N°5 · 400 g",
-     "tienda": "Pasta Spaghetti N°5 Carozzi 400 g",
-     "precio": 750
-    },
-    {
-     "id": "fideos2",
-     "rinde": "Lucchetti · Spaghetti N°5 · 400 g",
-     "tienda": "Spaghetti N°5 Lucchetti 400 g",
-     "precio": 740
-    },
-    {
-     "id": "fideos-int",
-     "rinde": "Carozzi · Spaghetti Integral · 400 g",
-     "tienda": "Pasta Spaghetti Carozzi Integral 400 g",
-     "precio": 917
-    },
-    {
-     "id": "aceite",
-     "rinde": "Belmont · Aceite Vegetal · 1 L",
-     "tienda": "Aceite Vegetal Belmont 1 L",
-     "precio": 2250
-    },
-    {
-     "id": "harina",
-     "rinde": "Selecta · Harina Sin Polvos de Hornear · 1 kg",
-     "tienda": "Harina Selecta Sin Polvos de Hornear 1 kg",
-     "precio": 1650
-    },
-    {
-     "id": "lentejas",
-     "rinde": "Banquete · Lentejas · 1 kg",
-     "tienda": "Lentejas Banquete 4 mm 1 kg",
-     "precio": 2990
-    },
-    {
-     "id": "salsa1",
-     "rinde": "Pomarola · Salsa de Tomate Italiana · 200 g",
-     "tienda": "Salsa de Tomate Pomarola Italiana 200 g",
-     "precio": 623
-    },
-    {
-     "id": "mayo",
-     "rinde": "Hellmann's · Mayonesa · 372 g",
-     "tienda": "Mayonesa Hellmann's Regular Doypack 372 g",
-     "precio": 2930
-    },
-    {
-     "id": "platano",
-     "rinde": "Granel · Plátano · 1 kg",
-     "tienda": "Nectarín Plátano Granel",
-     "precio": 1495
-    },
-    {
-     "id": "tomate",
-     "rinde": "Granel · Tomate · 1 kg",
-     "tienda": "Tomate Cóctel Variedades Granel",
-     "precio": 1338
-    },
-    {
-     "id": "papa",
-     "rinde": "Granel · Papa en Malla · 2 kg",
-     "tienda": "Papa Malla 2 kg",
-     "precio": 3950
-    },
-    {
-     "id": "palta",
-     "rinde": "Granel · Palta Hass · 1 kg",
-     "tienda": "Palta Hass Malla 1 kg",
-     "precio": 3890
-    },
-    {
-     "id": "lechuga",
-     "rinde": "Granel · Lechuga Escarola · 1 un",
-     "tienda": "Ensalada Lechuga Escarola 180 g",
-     "precio": 1090
-    },
-    {
-     "id": "cebolla",
-     "rinde": "Granel · Cebolla · 1 kg",
-     "tienda": "Cebolla Morada Granel",
-     "precio": 1125
-    },
-    {
-     "id": "limon",
-     "rinde": "Granel · Limón · 1 kg",
-     "tienda": "Limón Malla 1 kg",
-     "precio": 1590
-    },
-    {
-     "id": "molida",
-     "rinde": "Granel · Carne Molida 4% Grasa · 500 g",
-     "tienda": "Carne Molida de Vacuno Congelada 4% Grasa Cuisine & Co 500 g",
-     "precio": 7990
-    },
-    {
-     "id": "papas",
-     "rinde": "Lay's · Papas Fritas Corte Americano · 180 g",
-     "tienda": "Papas Fritas Lay's Corte Americano 180 g",
-     "precio": 2090
-    },
-    {
-     "id": "super8",
-     "rinde": "Nestlé · Super 8 · 29 g",
-     "tienda": "Oblea Bañada Super 8 29 g",
-     "precio": 570
-    },
-    {
-     "id": "papel",
-     "rinde": "Elite · Papel Higiénico Doble Hoja · 12 rollos",
-     "tienda": "Papel Higiénico Elite Ultra Suave Doble Hoja 25 m 12 un.",
-     "precio": 5990
-    },
-    {
-     "id": "papel2",
-     "rinde": "Confort · Papel Higiénico Doble Hoja · 12 rollos",
-     "tienda": "Papel Higiénico Confort Rendiplus Doble Hoja 27 m 12 un.",
-     "precio": 5890
-    },
-    {
-     "id": "toalla",
-     "rinde": "Elite · Toalla de Papel · 2 rollos",
-     "tienda": "Toalla de Papel Elite Deco 20 m 2 un.",
-     "precio": 2990
-    },
-    {
-     "id": "deter1",
-     "rinde": "Omo · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Omo Ultra Power Recarga 3 L",
-     "precio": 8490
-    },
-    {
-     "id": "deter2",
-     "rinde": "Popeye · Detergente Líquido · 3 L",
-     "tienda": "Detergente Líquido Popeye Bebé Hipoalergénico 3 L",
-     "precio": 16590
-    },
-    {
-     "id": "lavaloza",
-     "rinde": "Quix · Lavaloza Limón · 750 ml",
-     "tienda": "Lavaloza Líquido Quix Limón Botella 750 ml",
-     "precio": 3050
-    }
-   ],
-   "sin": [
-    "leche-choc (64 resultados)",
-    "yog-fru (40 resultados)",
-    "yog-gri (4 resultados)",
-    "yog-pro (40 resultados)",
-    "quesillo (32 resultados)",
-    "queso-crema (36 resultados)",
-    "huevos1 (12 resultados)",
-    "huevos2 (20 resultados)",
-    "coca (28 resultados)",
-    "coca-zero (20 resultados)",
-    "fanta (20 resultados)",
-    "fanta-zero (28 resultados)",
-    "nectar-light (40 resultados)",
-    "zuko (24 resultados)",
-    "agua2 (24 resultados)",
-    "te1 (60 resultados)",
-    "cafe2 (32 resultados)",
-    "chocapic (28 resultados)",
-    "fitness (12 resultados)",
-    "avena (28 resultados)",
-    "granola (32 resultados)",
-    "merm (28 resultados)",
-    "merm-sa (32 resultados)",
-    "pan (20 resultados)",
-    "pan2 (20 resultados)",
-    "pan-int (28 resultados)",
-    "aceite2 (40 resultados)",
-    "oliva (24 resultados)",
-    "azucar (28 resultados)",
-    "stevia (44 resultados)",
-    "sal (40 resultados)",
-    "atun1 (24 resultados)",
-    "atun2 (20 resultados)",
-    "porotos (44 resultados)",
-    "salsa2 (28 resultados)",
-    "mayo-l (24 resultados)",
-    "manzana (36 resultados)",
-    "pollo1 (20 resultados)",
-    "pollo2 (24 resultados)",
-    "vienesas (36 resultados)",
-    "vienesas-pavo (0 resultados)",
-    "jamon (20 resultados)",
-    "triton (12 resultados)",
-    "soda (36 resultados)",
-    "arroz-gall (28 resultados)",
-    "ramitas (28 resultados)",
-    "mani (32 resultados)",
-    "sahne (28 resultados)",
-    "barra (20 resultados)",
-    "cloro (56 resultados)",
-    "shampoo (44 resultados)",
-    "desodorante (72 resultados)",
-    "jabon (36 resultados)",
-    "gel (4 resultados)",
-    "panal1 (8 resultados)",
-    "panal2 (12 resultados)",
-    "leche-svelty (40 resultados)",
-    "leche-polvo2 (36 resultados)",
-    "leche-almendra (32 resultados)",
-    "leche-evap (24 resultados)"
-   ],
-   "fuente": "web",
-   "buscados": 344,
-   "conPrecio": 116,
-   "estado": "ok"
+   "muestras": [],
+   "sin": [],
+   "estado": "sin acceso (ninguna fuente respondió con productos)"
   },
   "lider": {
    "pruebas": [
@@ -830,9 +524,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=0e656159-0146-11f2-a5a7-5fd8572f2aa8\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"0e656159-0146-11f2-a5a7-5fd8572f2aa8\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=b02bc170-0215-11f2-9586-50da5753bfcc\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"b02bc170-0215-11f2-9586-50da5753bfcc\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=0e656159-0146-11f2-a5a7-5fd8572f2aa8\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"0e656159-0146-11f2-a5a7-5fd8572f2aa8\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=0e656159-01"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=b02bc170-0215-11f2-9586-50da5753bfcc\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"b02bc170-0215-11f2-9586-50da5753bfcc\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=b02bc170-02"
     },
     {
      "tipo": "web",
@@ -842,9 +536,9 @@
      "ejemplos": [],
      "titulo": "",
      "largo": 396,
-     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=0f54e797-0146-11f2-8353-24c4cd030607\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"0f54e797-0146-11f2-8353-24c4cd030607\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
+     "inicio": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=b0d99e58-0215-11f2-8601-a944ef32cb7f\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"b0d99e58-0215-11f2-8601-a944ef32cb7f\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eK",
      "pistas": [],
-     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=0f54e797-0146-11f2-8353-24c4cd030607\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"0f54e797-0146-11f2-8353-24c4cd030607\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=0f54e797-01"
+     "algolia": "{\"redirectUrl\":\"/blocked?url=Lw==\\u0026uuid=b0d99e58-0215-11f2-8601-a944ef32cb7f\\u0026vid=\\u0026g=b\",\"appId\":\"PXwySh5eKD\",\"jsClientSrc\":\"/px/PXwySh5eKD/init.js\",\"firstPartyEnabled\":true,\"vid\":\"\",\"uuid\":\"b0d99e58-0215-11f2-8601-a944ef32cb7f\",\"hostUrl\":\"/px/PXwySh5eKD/xhr\",\"blockScript\":\"/px/PXwySh5eKD/captcha/captcha.js?a=c\\u0026m=0\\u0026u=b0d99e58-02"
     },
     {
      "tipo": "web",
@@ -994,6 +688,12 @@
      "precio": 1050
     },
     {
+     "id": "fideos2",
+     "rinde": "Lucchetti · Spaghetti N°5 · 400 g",
+     "tienda": "Pasta spaghetti N° 5 Lucchetti 400 g Pasta spaghetti N°5 Lucchetti 400 g",
+     "precio": 1050
+    },
+    {
      "id": "fideos-int",
      "rinde": "Carozzi · Spaghetti Integral · 400 g",
      "tienda": "Pasta spaghetti integral Carozzi 400 g",
@@ -1118,12 +818,6 @@
      "rinde": "Elite · Toalla de Papel · 2 rollos",
      "tienda": "Toalla de papel Elite deco maxi rollo 2 un 20 mt",
      "precio": 2990
-    },
-    {
-     "id": "deter1",
-     "rinde": "Omo · Detergente Líquido · 3 L",
-     "tienda": "Detergente líquido Omo ultra power recarga 3 L",
-     "precio": 8750
     }
    ],
    "sin": [
@@ -1152,7 +846,6 @@
     "pan2 (4 resultados)",
     "pan-int (6 resultados)",
     "arroz2 (2 resultados)",
-    "fideos2 (0 resultados)",
     "aceite2 (40 resultados)",
     "oliva (0 resultados)",
     "azucar (3 resultados)",
@@ -1186,11 +879,12 @@
     "yog-nat (9 resultados)",
     "yog-batido-vain (3 resultados)",
     "yog-griego2 (3 resultados)",
-    "yog-pack (1 resultados)"
+    "yog-pack (1 resultados)",
+    "postre-leche (40 resultados)"
    ],
    "fuente": "unimarc-bff",
    "buscados": 344,
-   "conPrecio": 132,
+   "conPrecio": 133,
    "estado": "ok"
   },
   "tottus": {
@@ -1201,20 +895,20 @@
      "status": 200,
      "productos": 48,
      "ejemplos": [
+      "Leche Entera Natural Soprole 1 lt · $1000",
       "Leche Entera Natural Colun 1 L · $1190",
       "Leche Entera Natural · $1000",
-      "Leche Entera Natural Soprole 1 lt · $1000",
       "Leche Entera Natural · $1090"
      ],
      "ejemplo": {
-      "name": "Leche Entera Natural Colun 1 L",
-      "brand": "COLUN",
-      "v": 1190,
+      "name": "Leche Entera Natural Soprole 1 lt",
+      "brand": "SOPROLE",
+      "v": 1000,
       "l": 1350,
       "card": {},
       "ean": null,
-      "img": "https://media.tottus.cl/tottusCL/04016090_1/public",
-      "url": "https://www.tottus.cl/tottus-cl/articulo/112737597/leche-natural-colun-st-1-lt",
+      "img": "https://media.tottus.cl/tottusCL/04016012_1/public",
+      "url": "https://www.tottus.cl/tottus-cl/articulo/112737942/leche-entera-uht-c-tapa-soprole-1-lt",
       "extra": "",
       "agotado": false
      }
@@ -1479,7 +1173,7 @@
     "fanta (48 resultados)",
     "fanta-zero (48 resultados)",
     "nectar-light (48 resultados)",
-    "zuko (0 resultados)",
+    "zuko (48 resultados)",
     "agua (48 resultados)",
     "agua2 (48 resultados)",
     "te1 (48 resultados)",
@@ -1513,12 +1207,12 @@
     "jamon (48 resultados)",
     "triton (48 resultados)",
     "arroz-gall (48 resultados)",
-    "ramitas (48 resultados)",
+    "ramitas (0 resultados)",
     "mani (48 resultados)",
     "sahne (48 resultados)",
     "super8 (48 resultados)",
     "barra (47 resultados)",
-    "papel (48 resultados)",
+    "papel (0 resultados)",
     "papel2 (48 resultados)",
     "toalla (48 resultados)",
     "cloro (48 resultados)",
@@ -1526,7 +1220,7 @@
    ],
    "fuente": "web",
    "buscados": 344,
-   "conPrecio": 113,
+   "conPrecio": 112,
    "estado": "ok"
   },
   "acuenta": {
@@ -1557,7 +1251,7 @@
      "productos": 0,
      "ejemplos": [],
      "titulo": "Supermercado SuperBodega aCuenta | Precios Baratos Siempre",
-     "largo": 613047,
+     "largo": 613048,
      "inicio": "<!DOCTYPE html><html translate=\"no\" lang=\"es\" class=\"__variable_dd1b8f\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Suppo",
      "pistas": [
       "/_next/image?url=https%3A%2F%2Fecommerce-image-catalog.s3.us-east-1.amazonaws.com%2FAndres_Jimenez_Support%2FProduction%2Flogo_web_otros%2Bfondos_sba.png&amp;w=384&amp;q=75",
@@ -1608,6 +1302,12 @@
    ],
    "muestras": [
     {
+     "id": "pasta",
+     "rinde": "Colgate · Pasta Dental Total · 90 g",
+     "tienda": "Pasta Dental Total Whitening con Flúor 90gr",
+     "precio": 2000
+    },
+    {
      "id": "desodorante",
      "rinde": "Rexona · Desodorante Aerosol · 150 ml",
      "tienda": "Clinical Desodorante en aerosol classic 150ml",
@@ -1653,25 +1353,25 @@
      "id": "protector",
      "rinde": "Eucerin · Protector Solar FPS 50 · 50 ml",
      "tienda": "Protector Solar Cc Creme  Fps 50+ 50  mL",
-     "precio": 17633
+     "precio": 14990
     },
     {
      "id": "cepillo",
      "rinde": "Colgate · Cepillo de Dientes Suave · 2 un · 2 un",
-     "tienda": "Cepillo De Dientes Harry Potter, Ultra Suave 2 Und",
-     "precio": 3990
+     "tienda": "Cepillo De Dientes Total Whitening Suave 2 U",
+     "precio": 4990
     },
     {
-     "id": "enjuague",
-     "rinde": "Listerine · Enjuague Bucal · 500 ml",
-     "tienda": "Enjuague Bucal  Sandia Frescura Suave Sin Alcohol 500mL",
-     "precio": 6990
+     "id": "desodorante3",
+     "rinde": "Dove · Desodorante Roll-On · 50 ml",
+     "tienda": "Desodorante Roll On Clinical Tono 50Ml",
+     "precio": 3990
     },
     {
      "id": "toallas-higienicas",
      "rinde": "Kotex · Toallas Higiénicas · 16 un · 16 un",
      "tienda": "Toalla Higiénica Kotex Ultradiscreta Suave 16 un",
-     "precio": 2890
+     "precio": 2990
     },
     {
      "id": "ibu-600",
@@ -1813,11 +1513,10 @@
     }
    ],
    "sin": [
-    "pasta (5 resultados)",
     "shampoo (18 resultados)",
-    "jabon (0 resultados)",
+    "jabon (3 resultados)",
     "gel (3 resultados)",
-    "panal1 (1 resultados)",
+    "panal1 (0 resultados)",
     "panal2 (2 resultados)",
     "kitadol (3 resultados)",
     "para-inf (2 resultados)",
@@ -1827,19 +1526,19 @@
     "mascarilla (1 resultados)",
     "termometro (0 resultados)",
     "papel-3 (0 resultados)",
-    "panuelos (7 resultados)",
+    "panuelos (0 resultados)",
     "desinfectante (0 resultados)",
     "toallas-humedas (0 resultados)",
     "pasta-dental2 (3 resultados)",
     "pasta-dental3 (4 resultados)",
-    "hilo-dental (3 resultados)",
+    "enjuague (2 resultados)",
+    "hilo-dental (2 resultados)",
     "shampoo2 (0 resultados)",
     "shampoo3 (0 resultados)",
-    "acondicionador (17 resultados)",
+    "acondicionador (18 resultados)",
     "jabon-barra (0 resultados)",
     "desodorante2 (2 resultados)",
-    "desodorante3 (0 resultados)",
-    "tampones (3 resultados)",
+    "tampones (1 resultados)",
     "afeitadora (17 resultados)",
     "panal3 (1 resultados)",
     "panal-adulto (1 resultados)",
@@ -1867,16 +1566,17 @@
     "suero-fisiologico (4 resultados)",
     "gotas-ojos (1 resultados)",
     "vitd (1 resultados)",
-    "alcohol-70 (4 resultados)",
+    "alcohol-70 (2 resultados)",
     "agua-oxigenada (2 resultados)",
-    "parches (12 resultados)",
+    "parches (10 resultados)",
     "gasa (0 resultados)",
     "preservativos (2 resultados)",
-    "protector2 (8 resultados)"
+    "protector2 (1 resultados)",
+    "protector-gen (34 resultados)"
    ],
    "fuente": "cruzverde-api",
    "buscados": 99,
-   "conPrecio": 34,
+   "conPrecio": 35,
    "estado": "ok"
   },
   "salcobrand": {
@@ -2187,7 +1887,7 @@
     "desloratadina (10 resultados)",
     "omeprazol-28 (4 resultados)",
     "lansoprazol (1 resultados)",
-    "famotidina (17 resultados)",
+    "famotidina (1 resultados)",
     "sal-fruta (2 resultados)",
     "viadil (3 resultados)",
     "suero-oral (1 resultados)",
